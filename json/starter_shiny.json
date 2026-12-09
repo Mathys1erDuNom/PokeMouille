@@ -21,7 +21,7 @@
         "xp_evo": 263,
         "evo": {
             "name": "Luxio",
-            "file": "pokemon_gen4_normal.json"
+            "file": "pokemon_gen4_shiny.json"
         }
     },
     {
@@ -48,7 +48,7 @@
         "xp_evo": 292,
         "evo": {
             "name": "Escroco",
-            "file": "pokemon_gen5_normal.json"
+            "file": "pokemon_gen5_shiny.json"
         }
     },
     {
@@ -74,7 +74,7 @@
         "xp_evo": 300,
         "evo": {
             "name": "Carmache",
-            "file": "pokemon_gen4_normal.json"
+            "file": "pokemon_gen4_shiny.json"
         }
     },
     {
@@ -100,7 +100,7 @@
         "xp_evo": 198,
         "evo": {
             "name": "Kirlia",
-            "file": "pokemon_gen3_normal.json"
+            "file": "pokemon_gen3_shiny.json"
         }
     },
     {
@@ -126,7 +126,7 @@
         "xp_evo": 305,
         "evo": {
             "name": "Ouvrifier",
-            "file": "pokemon_gen5_normal.json"
+            "file": "pokemon_gen5_shiny.json"
         }
     },
     {
@@ -151,7 +151,7 @@
         "xp_evo": 305,
         "evo": {
             "name": "Machopeur",
-            "file": "pokemon_gen1_normal.json"
+            "file": "pokemon_gen1_shiny.json"
         }
     },
     {
@@ -176,7 +176,7 @@
         "xp_evo": 280,
         "evo": {
             "name": "Roselia",
-            "file": "pokemon_gen3_normal.json"
+            "file": "pokemon_gen3_shiny.json"
         }
     }
 ]
