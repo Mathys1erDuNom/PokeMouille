@@ -83,19 +83,19 @@ def setup_rocket(bot):
         Restaure uniquement les Pokémon du membre qui a exécuté la commande.
         """
         user_id = str(ctx.author.id)
-        required_badges = {100}#, 101, 102, 103, 104, 105, 106, 107}
+        required_badges = {100, 101, 102, 103, 104, 105, 106, 107}
         user_badges = set(get_user_badges(user_id))
-
+    
         if not required_badges.issubset(user_badges):
             badge_names = {
                 "Jessie": 100,
-                #"James": 101,
-               # "Butch": 102,
-               # "Cassidy": 103,
-               # "Proton": 104,
-               # "Ariana": 105,
-               # "Archer": 106,
-               # "Giovanni": 107,
+                "James": 101,
+                "Butch": 102,
+                "Cassidy": 103,
+                "Proton": 104,
+                "Ariana": 105,
+                "Archer": 106,
+                "Giovanni": 107,
             }
             missing_badges = [
                 name for name, badge_id in badge_names.items()

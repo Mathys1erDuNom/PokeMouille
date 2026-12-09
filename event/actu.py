@@ -237,7 +237,7 @@ def item_embed(item: dict, lieu_name: str) -> tuple[discord.Embed, discord.File 
     file = None
     image_path = item.get("image", "")
     if image_path and not os.path.isabs(image_path):
-        image_path = os.path.join(os.path.dirname(__file__), image_path)
+        image_path = os.path.join(PROJECT_ROOT, image_path)
 
     if image_path and os.path.exists(image_path):
         filename = os.path.basename(image_path)
@@ -398,7 +398,7 @@ def setup_actu(bot: commands.Bot, cur):
         image_path = actu.get("image", "")
         if image_path:
             if not os.path.isabs(image_path):
-                image_path = os.path.join(os.path.dirname(__file__), image_path)
+                image_path = os.path.join(PROJECT_ROOT, image_path)
             if os.path.exists(image_path):
                 filename = os.path.basename(image_path)
                 file = discord.File(image_path, filename=filename)

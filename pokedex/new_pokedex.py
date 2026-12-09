@@ -378,8 +378,8 @@ def setup_new_pokedex(bot, full_pokemon_shiny_data, full_pokemon_data, type_spri
 
 
 
-    is_croco()
     @bot.command()
+    @is_croco()
     async def remove_pokemon(ctx, user_input: str, pokemon_name: str):
         import re
         match = re.match(r"<@!?(\d+)>", user_input)
@@ -402,8 +402,8 @@ def setup_new_pokedex(bot, full_pokemon_shiny_data, full_pokemon_data, type_spri
 
 
 
-    is_croco()
     @bot.command()
+    @is_croco()
     async def boost_iv(ctx, user: discord.Member, pokemon_name: str, iv_increase: int):
         """
         Augmente les IV d'un Pokémon pour un utilisateur.

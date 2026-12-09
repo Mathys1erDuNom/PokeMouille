@@ -1,4 +1,6 @@
 # battle_state.py
+import random
+
 
 class BattleState:
     def __init__(self, player_team, bot_team):
@@ -10,6 +12,35 @@ class BattleState:
 
         self.player_hp_pool = [p["stats"]["hp"] for p in player_team]
         self.bot_hp_pool = [p["stats"]["hp"] for p in bot_team]
+
+        # Statut par Pokémon : clé (côté, index) -> "sommeil" | "paralysie" | "gel" | "brule" | "poison"
+        self.status = {}
+        self.sleep_left = {}  # tours de sommeil restants
+
+    def active_index(self, side):
+        return self.active_player_index if side == "player" else self.active_bot_index
+
+    def get_status(self, side):
+        return self.status.get((side, self.active_index(side)))
+
+    def apply_status(self, side, name):
+        key = (side, self.active_index(side))
+        if key in self.status:
+            return False
+        self.status[key] = name
+        if name == "sommeil":
+            self.sleep_left[key] = random.randint(1, 3)
+        return True
+
+    def clear_status(self, side):
+        key = (side, self.active_index(side))
+        self.status.pop(key, None)
+        self.sleep_left.pop(key, None)
+
+    def effective_speed(self, side):
+        mon = self.active_player if side == "player" else self.active_bot
+        speed = mon["stats"]["speed"]
+        return speed // 2 if self.get_status(side) == "paralysie" else speed
 
     @property
     def active_player(self):

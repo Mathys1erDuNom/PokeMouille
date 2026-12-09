@@ -5,6 +5,7 @@ import asyncio
 import random
 import json
 import os
+from utils import is_croco
 
 project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 json_dir = os.path.join(project_root, "json")
@@ -97,6 +98,7 @@ def setup_quiz_commands(bot, spawn_pokemon, role_id, is_under_ban_func, question
 
     # ─── Commande manuelle (usage admin) ───────────────────────────────────────
     @bot.command()
+    @is_croco()
     async def quiz(ctx):
         if authorized_user_id is not None and ctx.author.id != authorized_user_id:
             await ctx.send("⛔ Tu n'as pas la permission d'utiliser cette commande.")

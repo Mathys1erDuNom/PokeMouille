@@ -49,3 +49,4 @@ def set_event_active(event_name: str, active: bool, ends_at=None) -> None:
             started_at = CASE WHEN EXCLUDED.active THEN now() ELSE event_status.started_at END
     """, (event_name, active, ends_at, active))
     conn.commit()
+

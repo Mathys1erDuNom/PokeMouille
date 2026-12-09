@@ -568,7 +568,7 @@ async def spawn_pokemon(channel, force=False, author=None, target_user: discord.
             if author else
             f"Un **{display_name}** sauvage est apparu !"
         )
-        description = "C'est un Pokémon BRILLANT ! Tape vite `!catch` ou '!capture' pour le capturer"
+        description = "C'est un Pokémon ! Tape vite `!catch` ou '!capture' pour le capturer"
         color = 0x00FF00
 
     if target_user:
@@ -655,8 +655,8 @@ async def spawn_pokemon(channel, force=False, author=None, target_user: discord.
 
 
 ## Intervalle spawn MP
-MIN_SPAWN = 15*60*60 # // ici c'est un test 15H /  vrai valeur ->#14400 #4h
-MAX_SPAWN = 16*60*60# // ici c'est un test 15H /  vrai valeur ->18000 #5h
+MIN_SPAWN = 4*60*60 # //  #4h
+MAX_SPAWN = 5*60*60# //  #5h
 
 @tasks.loop(seconds=120)
 async def check_voice_channel():
@@ -944,7 +944,7 @@ async def catch(ctx):
             return
 
         # --- 🎲 SYSTÈME DE CHANCE (1 chance sur 4) ---
-        reussite = random.randint(1, 4) # Génère 1, 4
+        #reussite = random.randint(1, 4) # Génère 1, 4
         
         # On envoie d'abord la Pokéball
         embed_pokeball = discord.Embed(
@@ -954,11 +954,11 @@ async def catch(ctx):
         if pokeball_url:
             embed_pokeball.set_thumbnail(url=pokeball_url)
         await ctx.send(embed=embed_pokeball)
-
-        if reussite == 1:  # Échec 
-            print(f"[TRACE {trace_id}] [LOG] Échec de la capture (Tirage: {reussite})")
-            await ctx.send(f"💨 **Oh non ! Le Pokémon s'est échappé de la Ball !** Retente dans 10 secondes.")
-            return # On s'arrête ici, le cooldown de 10s s'applique !
+        #
+        #if reussite == 1:  # Échec 
+         #   print(f"[TRACE {trace_id}] [LOG] Échec de la capture (Tirage: {reussite})")
+          #  await ctx.send(f"💨 **Oh non ! Le Pokémon s'est échappé de la Ball !** Retente dans 10 secondes.")
+           # return # On s'arrête ici, le cooldown de 10s s'applique !
 
         # --- 🎉 SUCCESS (Si reussite != 1 ) ---
         pokemon_name = current
@@ -1218,8 +1218,9 @@ with open(badges_file, "r", encoding="utf-8") as f:
 # Setup du module badge
 setup_badges(bot, full_badge_data)
 
-from event.actu import setup_actu
-setup_actu(bot,cur)
+# Événement actu désactivé (module event/actu.py conservé) : décommenter pour réactiver
+# from event.actu import setup_actu
+# setup_actu(bot,cur)
 
 
 setupxp(bot)
@@ -1399,8 +1400,9 @@ setup_croco_event(
 
 setup_inventory(bot)
 
-from shop.receleur import setup_receleur
-setup_receleur(bot)
+# Receleur désactivé (!receleur) : décommenter pour réactiver
+# from shop.receleur import setup_receleur
+# setup_receleur(bot)
 setup_region(bot)
 setup_regions()
 
@@ -1457,7 +1459,10 @@ from BDD.chenil import setup_chenil
 
 setup_chenil(bot,TEXT_CHANNEL_ID)
 setup_raid(bot)
-from event.planner import planner_loop
+from event.starter import setup_starter
+setup_starter(bot)
+from event.planner import planner_loop, setup_planner
+setup_planner(bot)
 riche_or_not = True
 
 async def auto_event_loop():
@@ -1617,6 +1622,7 @@ async def police(ctx):
 
 
 @bot.command()
+@is_croco()
 async def timeevent(ctx):
     global next_event_time, next_event_name
 

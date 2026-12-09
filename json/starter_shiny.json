@@ -1,0 +1,182 @@
+[
+    {
+        "name": "Lixy_shiny",
+        "type": [
+            "electrique"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/403.png",
+        "attacks": [
+            "Charge",
+            "Eclair"
+        ],
+        "stats": {
+            "hp": 45,
+            "attack": 65,
+            "defense": 34,
+            "special_attack": 40,
+            "special_defense": 34,
+            "speed": 45
+        },
+        "current_xp": 0,
+        "xp_evo": 263,
+        "evo": {
+            "name": "Luxio",
+            "file": "pokemon_gen4_normal.json"
+        }
+    },
+    {
+        "name": "Mascaïman_shiny",
+        "type": [
+            "sol",
+            "tenebres"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/551.png",
+        "attacks": [
+            "Coupe",
+            "Seisme",
+            "Tranche-Nuit"
+        ],
+        "stats": {
+            "hp": 50,
+            "attack": 72,
+            "defense": 35,
+            "special_attack": 35,
+            "special_defense": 35,
+            "speed": 65
+        },
+        "current_xp": 0,
+        "xp_evo": 292,
+        "evo": {
+            "name": "Escroco",
+            "file": "pokemon_gen5_normal.json"
+        }
+    },
+    {
+        "name": "Griknot_shiny",
+        "type": [
+            "dragon",
+            "sol"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/443.png",
+        "attacks": [
+            "Coupe",
+            "Dracochoc"
+        ],
+        "stats": {
+            "hp": 58,
+            "attack": 70,
+            "defense": 45,
+            "special_attack": 40,
+            "special_defense": 45,
+            "speed": 42
+        },
+        "current_xp": 0,
+        "xp_evo": 300,
+        "evo": {
+            "name": "Carmache",
+            "file": "pokemon_gen4_normal.json"
+        }
+    },
+    {
+        "name": "Tarsal_shiny",
+        "type": [
+            "psy",
+            "fee"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/280.png",
+        "attacks": [
+            "Pouvoir Lunaire",
+            "Psyko"
+        ],
+        "stats": {
+            "hp": 28,
+            "attack": 25,
+            "defense": 25,
+            "special_attack": 45,
+            "special_defense": 35,
+            "speed": 40
+        },
+        "current_xp": 0,
+        "xp_evo": 198,
+        "evo": {
+            "name": "Kirlia",
+            "file": "pokemon_gen3_normal.json"
+        }
+    },
+    {
+        "name": "Charpenti_shiny",
+        "type": [
+            "combat"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/532.png",
+        "attacks": [
+            "EcraseFace",
+            "Poing Comète",
+            "Ultimapoing"
+        ],
+        "stats": {
+            "hp": 75,
+            "attack": 80,
+            "defense": 55,
+            "special_attack": 25,
+            "special_defense": 35,
+            "speed": 35
+        },
+        "current_xp": 0,
+        "xp_evo": 305,
+        "evo": {
+            "name": "Ouvrifier",
+            "file": "pokemon_gen5_normal.json"
+        }
+    },
+    {
+        "name": "Machoc_shiny",
+        "type": [
+            "combat"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/66.png",
+        "attacks": [
+            "Charge",
+            "Poing Karate"
+        ],
+        "stats": {
+            "hp": 70,
+            "attack": 80,
+            "special_attack": 35,
+            "speed": 35,
+            "defense": 50,
+            "special_defense": 35
+        },
+        "current_xp": 0,
+        "xp_evo": 305,
+        "evo": {
+            "name": "Machopeur",
+            "file": "pokemon_gen1_normal.json"
+        }
+    },
+    {
+        "name": "Rozbouton_shiny",
+        "type": [
+            "plante",
+            "poison"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/406.png",
+        "attacks": [
+            "Fouet Lianes"
+        ],
+        "stats": {
+            "hp": 40,
+            "attack": 30,
+            "defense": 35,
+            "special_attack": 50,
+            "special_defense": 70,
+            "speed": 55
+        },
+        "current_xp": 0,
+        "xp_evo": 280,
+        "evo": {
+            "name": "Roselia",
+            "file": "pokemon_gen3_normal.json"
+        }
+    }
+]

@@ -9,6 +9,7 @@ import random
 from io import BytesIO
 from BDD.inventory_db import add_item
 from BDD.money_db import get_balance, remove_money
+from utils import is_croco
 from db_connection import get_connection
 from datetime import datetime
 
@@ -392,6 +393,7 @@ def setup_marche_noir(bot):
     """Enregistre la commande !marchenoir sur le bot."""
 
     @bot.command(name="marchenoir")
+    @is_croco()
     async def marche_noir(ctx):
         """Ouvre le marché noir — stock limité et aléatoire."""
         await run_marche_noir(ctx.channel, ctx.author.id)
