@@ -48,5 +48,120 @@
         "question": "Quel Pokémon est considéré comme le 'Pokémon cloné' ?",
         "options": ["Mew", "Mewtwo", "Genesect", "Deoxys"],
         "answer": "Mewtwo"
+    },
+    {
+        "question": "Quel est le Pokémon numéro 1 du Pokédex national ?",
+        "options": ["Bulbizarre", "Salamèche", "Carapuce", "Chenipan"],
+        "answer": "Bulbizarre"
+    },
+    {
+        "question": "Quel est le Pokémon numéro 6 du Pokédex national ?",
+        "options": ["Dracaufeu", "Dracolosse", "Reptincel", "Salamèche"],
+        "answer": "Dracaufeu"
+    },
+    {
+        "question": "Quel est le Pokémon numéro 150 du Pokédex national ?",
+        "options": ["Mew", "Mewtwo", "Dialga", "Arceus"],
+        "answer": "Mewtwo"
+    },
+    {
+        "question": "Quel est le Pokémon numéro 133 du Pokédex national ?",
+        "options": ["Évoli", "Ronflex", "Mentali", "Pikachu"],
+        "answer": "Évoli"
+    },
+    {
+        "question": "Quel est le starter de type Eau de Kanto ?",
+        "options": ["Carapuce", "Bulbizarre", "Salamèche", "Tortipouss"],
+        "answer": "Carapuce"
+    },
+    {
+        "question": "De quel type est Pikachu ?",
+        "options": ["Électrik", "Feu", "Eau", "Sol"],
+        "answer": "Électrik"
+    },
+    {
+        "question": "Quel type est immunisé contre le type Normal ?",
+        "options": ["Spectre", "Psy", "Roche", "Acier"],
+        "answer": "Spectre"
+    },
+    {
+        "question": "Dans quelle région se déroule la génération 1 ?",
+        "options": ["Johto", "Kanto", "Hoenn", "Sinnoh"],
+        "answer": "Kanto"
+    },
+    {
+        "question": "Dans quelle région se déroule la génération 2 ?",
+        "options": ["Johto", "Sinnoh", "Kanto", "Unys"],
+        "answer": "Johto"
+    },
+    {
+        "question": "Dans quelle région se déroule la génération 4 ?",
+        "options": ["Unys", "Sinnoh", "Kalos", "Hoenn"],
+        "answer": "Sinnoh"
+    },
+    {
+        "question": "Dans quelle région se déroule la génération 5 ?",
+        "options": ["Unys", "Kalos", "Alola", "Galar"],
+        "answer": "Unys"
+    },
+    {
+        "question": "Quel Pokémon légendaire de Sinnoh contrôle l'espace ?",
+        "options": ["Dialga", "Palkia", "Giratina", "Arceus"],
+        "answer": "Palkia"
+    },
+    {
+        "question": "Quelle pierre fait évoluer Évoli en Pyroli ?",
+        "options": ["Pierre Feu", "Pierre Eau", "Pierre Foudre", "Pierre Plante"],
+        "answer": "Pierre Feu"
+    },
+    {
+        "question": "Quelle évolution d'Évoli utilise la Pierre Foudre ?",
+        "options": ["Voltali", "Aquali", "Pyroli", "Mentali"],
+        "answer": "Voltali"
+    },
+    {
+        "question": "Quelle est la préévolution d'Ectoplasma ?",
+        "options": ["Fantominus", "Spectrum", "Goupix", "Voltorbe"],
+        "answer": "Spectrum"
+    },
+    {
+        "question": "De quel type est Mewtwo ?",
+        "options": ["Psy", "Combat", "Spectre", "Acier"],
+        "answer": "Psy"
+    },
+    {
+        "question": "De quel type est Ronflex ?",
+        "options": ["Normal", "Eau", "Plante", "Combat"],
+        "answer": "Normal"
+    },
+    {
+        "question": "Quel est le Pokémon numéro 94 du Pokédex national ?",
+        "options": ["Ectoplasma", "Spectrum", "Fantominus", "Voltorbe"],
+        "answer": "Ectoplasma"
+    },
+    {
+        "question": "Quel est le Pokémon numéro 143 du Pokédex national ?",
+        "options": ["Ronflex", "Évoli", "Mew", "Pikachu"],
+        "answer": "Ronflex"
+    },
+    {
+        "question": "Quel Pokémon est considéré comme le créateur de l'univers Pokémon ?",
+        "options": ["Arceus", "Mew", "Dialga", "Palkia"],
+        "answer": "Arceus"
+    },
+    {
+        "question": "Quel est le starter de type Feu de Johto ?",
+        "options": ["Héricendre", "Kaiminus", "Germignon", "Tortipouss"],
+        "answer": "Héricendre"
+    },
+    {
+        "question": "Quel est le starter de type Plante de Sinnoh ?",
+        "options": ["Tortipouss", "Ouisticram", "Tiplouf", "Germignon"],
+        "answer": "Tortipouss"
+    },
+    {
+        "question": "Quel est le starter de type Eau de Hoenn ?",
+        "options": ["Gobou", "Arcko", "Poussifeu", "Carapuce"],
+        "answer": "Gobou"
     }
 ]
