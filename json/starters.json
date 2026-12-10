@@ -230,6 +230,56 @@
             "name": "Cochignon",
             "file": "pokemon_gen2_normal.json"
         }
+    },
+    {
+        "name": "Lixy",
+        "type": [
+            "electrique"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/403.png",
+        "attacks": [
+            "Charge",
+            "Eclair"
+        ],
+        "stats": {
+            "hp": 45,
+            "attack": 65,
+            "defense": 34,
+            "special_attack": 40,
+            "special_defense": 34,
+            "speed": 45
+        },
+        "current_xp": 0,
+        "xp_evo": 263,
+        "evo": {
+            "name": "Luxio",
+            "file": "pokemon_gen4_normal.json"
+        }
+    },
+    {
+        "name": "Lixy",
+        "type": [
+            "electrique"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/403.png",
+        "attacks": [
+            "Charge",
+            "Eclair"
+        ],
+        "stats": {
+            "hp": 45,
+            "attack": 65,
+            "defense": 34,
+            "special_attack": 40,
+            "special_defense": 34,
+            "speed": 45
+        },
+        "current_xp": 0,
+        "xp_evo": 263,
+        "evo": {
+            "name": "Luxio",
+            "file": "pokemon_gen4_normal.json"
+        }
     }
 
   
