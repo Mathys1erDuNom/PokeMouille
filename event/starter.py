@@ -12,7 +12,7 @@ from utils import generate_ivs, apply_ivs
 
 STARTER_CHOICES = 3 # nombre de choix
 SHINY_RATE = 1 / 6  # taux de shiny 
-STARTER_COOLDOWN = 5 * 3600  # secondes avant de pouvoir relancer !starter après un choix non fait
+STARTER_COOLDOWN = 1 * 3600  # secondes avant de pouvoir relancer !starter après un choix non fait
 # shortcut: cooldown en mémoire, perdu au redémarrage du bot, stocker en base si ça doit tenir
 _starter_blocked_until = {}  # user_id (str) -> timestamp
 _json_dir = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "json")
