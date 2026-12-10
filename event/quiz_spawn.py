@@ -23,7 +23,7 @@ def load_questions(file_name):
         return json.load(f)
 
 
-def setup_quiz_commands(bot, spawn_pokemon, role_id, is_under_ban_func, questions_file="questions.json", authorized_user_id=None):
+def setup_quiz_commands(bot, spawn_pokemon, role_id, is_under_ban_func, questions_file="questions.json", authorized_user_id=None, voice_channel_id=None):
     questions = load_questions(questions_file)
     if not questions:
         print("[ERREUR] Aucune question chargée, le quiz ne fonctionnera pas.")
@@ -41,6 +41,12 @@ def setup_quiz_commands(bot, spawn_pokemon, role_id, is_under_ban_func, question
 
             if is_under_ban_func(guild_id, user_id):
                 await interaction.response.send_message("⏳ Tu es sous ban. Attends encore un peu avant de répondre.", ephemeral=True)
+                return
+
+            # Il faut être en vocal, sauf le croco (authorized_user_id)
+            vc = interaction.user.voice.channel if interaction.user.voice else None
+            if user_id != authorized_user_id and (vc is None or vc.id != voice_channel_id):
+                await interaction.response.send_message("🔇 Tu dois être en vocal pour répondre.", ephemeral=True)
                 return
 
             if user_id in answered_users:

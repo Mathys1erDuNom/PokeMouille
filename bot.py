@@ -1426,14 +1426,16 @@ setup_guess_pokemon_command(
     spawn_pokemon=spawn_pokemon,
     role_id=ROLE_ID,
     authorized_user_id=TARGET_USER_ID_CROCO,
-    is_under_ban_func=is_under_ban
+    is_under_ban_func=is_under_ban,
+    voice_channel_id=VOICE_CHANNEL_ID
 )
 setup_quiz_commands(
     bot,
     spawn_pokemon,
     ROLE_ID,
     is_under_ban_func=is_under_ban,
-    authorized_user_id=TARGET_USER_ID_CROCO
+    authorized_user_id=TARGET_USER_ID_CROCO,
+    voice_channel_id=VOICE_CHANNEL_ID
 )
  
  #  Durée entre chaque événement (en secondes)

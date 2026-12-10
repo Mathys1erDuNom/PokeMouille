@@ -45,7 +45,7 @@ def load_shiny_data():
         return json.load(f)
 
 
-def setup_guess_pokemon_command(bot, spawn_pokemon=None, role_id=None, authorized_user_id=None, is_under_ban_func=None):
+def setup_guess_pokemon_command(bot, spawn_pokemon=None, role_id=None, authorized_user_id=None, is_under_ban_func=None, voice_channel_id=None):
     base_data = load_pokemon_data()
     all_pokemon = base_data
 
@@ -62,6 +62,12 @@ def setup_guess_pokemon_command(bot, spawn_pokemon=None, role_id=None, authorize
 
             if is_under_ban_func and is_under_ban_func(guild_id, user_id):
                 await interaction.response.send_message("⏳ Tu es sous ban. Attends encore un peu avant de répondre.", ephemeral=True)
+                return
+
+            # Il faut être en vocal, sauf le croco (authorized_user_id)
+            vc = interaction.user.voice.channel if interaction.user.voice else None
+            if user_id != authorized_user_id and (vc is None or vc.id != voice_channel_id):
+                await interaction.response.send_message("🔇 Tu dois être en vocal pour répondre.", ephemeral=True)
                 return
 
             if user_id in answered_users:
