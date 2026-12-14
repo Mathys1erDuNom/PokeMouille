@@ -1,4 +1,5 @@
-[ {
+[
+    {
         "name": "Fantominus",
         "probabilité": 0.45,
         "type": [
@@ -10,7 +11,7 @@
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 30,
+            "hp": 80,
             "attack": 35,
             "special_attack": 100,
             "speed": 80,
@@ -26,7 +27,7 @@
     },
     {
         "name": "Spectrum",
-        "probabilité": 0.20,
+        "probabilité": 0.2,
         "type": [
             "spectre",
             "poison"
@@ -36,7 +37,7 @@
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 50,
             "special_attack": 135,
             "speed": 105,
@@ -64,7 +65,7 @@
             "Lance-Flammes"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 65,
             "special_attack": 150,
             "speed": 130,
@@ -80,7 +81,7 @@
     },
     {
         "name": "Motisma",
-         "probabilité": 0.10,
+        "probabilité": 0.1,
         "type": [
             "electrique",
             "spectre"
@@ -92,7 +93,7 @@
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 50,
             "defense": 77,
             "special_attack": 95,
@@ -106,5 +107,4 @@
             "file": "pas evo"
         }
     }
-
-]  
+]

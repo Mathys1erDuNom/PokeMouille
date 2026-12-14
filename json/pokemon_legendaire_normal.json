@@ -1,5 +1,4 @@
-[   
-
+[
     {
         "name": "Mewtwo",
         "type": [
@@ -12,7 +11,7 @@
             "Aura Sphere"
         ],
         "stats": {
-            "hp": 106,
+            "hp": 156,
             "attack": 110,
             "special_attack": 154,
             "speed": 130,
@@ -25,7 +24,8 @@
             "name": "pas evo",
             "file": "pas evo"
         }
-    },{
+    },
+    {
         "name": "Artikodin",
         "type": [
             "glace",
@@ -38,7 +38,7 @@
             "Vent Glace"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 85,
             "special_attack": 125,
             "speed": 85,
@@ -65,7 +65,7 @@
             "Tonnerre"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 90,
             "special_attack": 125,
             "speed": 100,
@@ -92,7 +92,7 @@
             "Lance-Flammes"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 100,
             "special_attack": 125,
             "speed": 90,
@@ -118,7 +118,7 @@
             "Aura Sphere"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 100,
             "special_attack": 100,
             "speed": 100,
@@ -131,7 +131,8 @@
             "name": "pas evo",
             "file": "pas evo"
         }
-    },{
+    },
+    {
         "name": "Lugia",
         "type": [
             "psy",
@@ -145,7 +146,7 @@
             "Seisme"
         ],
         "stats": {
-            "hp": 106,
+            "hp": 156,
             "attack": 90,
             "defense": 130,
             "special_attack": 90,
@@ -158,7 +159,8 @@
             "name": "pas evo",
             "file": "pas evo"
         }
-    },{
+    },
+    {
         "name": "Raikou",
         "type": [
             "electrique"
@@ -171,7 +173,7 @@
             "Morsure"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 85,
             "defense": 75,
             "special_attack": 115,
@@ -198,7 +200,7 @@
             "Lance-Flammes"
         ],
         "stats": {
-            "hp": 115,
+            "hp": 165,
             "attack": 115,
             "defense": 85,
             "special_attack": 90,
@@ -225,7 +227,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 75,
             "defense": 115,
             "special_attack": 90,
@@ -253,7 +255,7 @@
             "Meteore"
         ],
         "stats": {
-            "hp": 106,
+            "hp": 156,
             "attack": 130,
             "defense": 90,
             "special_attack": 110,
@@ -281,7 +283,7 @@
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 100,
             "defense": 100,
             "special_attack": 100,
@@ -294,7 +296,8 @@
             "name": "pas evo",
             "file": "pas evo"
         }
-    },{
+    },
+    {
         "name": "Regirock",
         "type": [
             "roche"
@@ -306,7 +309,7 @@
             "Jet de Pierre"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 100,
             "defense": 200,
             "special_attack": 50,
@@ -332,7 +335,7 @@
             "Laser Glace"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 50,
             "defense": 100,
             "special_attack": 100,
@@ -358,7 +361,7 @@
             "Poing Eclair"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 75,
             "defense": 150,
             "special_attack": 75,
@@ -384,7 +387,7 @@
             "Dracochoc"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 80,
             "defense": 90,
             "special_attack": 110,
@@ -410,7 +413,7 @@
             "Dracochoc"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 90,
             "defense": 80,
             "special_attack": 130,
@@ -437,7 +440,7 @@
             "Tonnerre"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 100,
             "defense": 90,
             "special_attack": 150,
@@ -464,7 +467,7 @@
             "Lame de Roc"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 150,
             "defense": 140,
             "special_attack": 100,
@@ -492,7 +495,7 @@
             "Dracochoc"
         ],
         "stats": {
-            "hp": 105,
+            "hp": 155,
             "attack": 150,
             "defense": 90,
             "special_attack": 150,
@@ -519,7 +522,7 @@
             "Poing Glace"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 100,
             "defense": 100,
             "special_attack": 100,
@@ -546,7 +549,7 @@
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 150,
             "defense": 50,
             "special_attack": 150,
@@ -559,7 +562,8 @@
             "name": "pas evo",
             "file": "pas evo"
         }
-    },{
+    },
+    {
         "name": "Motisma",
         "type": [
             "electrique",
@@ -572,7 +576,7 @@
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 50,
             "defense": 77,
             "special_attack": 95,
@@ -597,7 +601,7 @@
             "Psyko"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 75,
             "defense": 130,
             "special_attack": 75,
@@ -622,7 +626,7 @@
             "Psyko"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 105,
             "defense": 105,
             "special_attack": 105,
@@ -647,7 +651,7 @@
             "Psyko"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 125,
             "defense": 70,
             "special_attack": 125,
@@ -675,7 +679,7 @@
             "Luminocanon"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 120,
             "defense": 120,
             "special_attack": 150,
@@ -703,7 +707,7 @@
             "Aurasphere"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 120,
             "defense": 100,
             "special_attack": 150,
@@ -731,7 +735,7 @@
             "Griffe Acier"
         ],
         "stats": {
-            "hp": 91,
+            "hp": 141,
             "attack": 90,
             "defense": 106,
             "special_attack": 130,
@@ -758,7 +762,7 @@
             "Vent Glace"
         ],
         "stats": {
-            "hp": 110,
+            "hp": 160,
             "attack": 160,
             "defense": 110,
             "special_attack": 80,
@@ -786,7 +790,7 @@
             "Aurasphere"
         ],
         "stats": {
-            "hp": 150,
+            "hp": 200,
             "attack": 100,
             "defense": 120,
             "special_attack": 100,
@@ -813,7 +817,7 @@
             "Tonnerre"
         ],
         "stats": {
-            "hp": 120,
+            "hp": 170,
             "attack": 70,
             "defense": 110,
             "special_attack": 75,
@@ -839,7 +843,7 @@
             "Eclat Magique"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 80,
             "defense": 80,
             "special_attack": 80,
@@ -865,7 +869,7 @@
             "Eclat Magique"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 100,
             "defense": 100,
             "special_attack": 100,
@@ -892,7 +896,7 @@
             "Psyko"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 90,
             "defense": 90,
             "special_attack": 135,
@@ -918,7 +922,7 @@
             "Eclat Magique"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 100,
             "defense": 100,
             "special_attack": 100,
@@ -945,7 +949,7 @@
             "Cannicule"
         ],
         "stats": {
-            "hp": 120,
+            "hp": 170,
             "attack": 120,
             "defense": 120,
             "special_attack": 120,
@@ -958,7 +962,8 @@
             "name": "pas evo",
             "file": "pas evo"
         }
-    },{
+    },
+    {
         "name": "Cobaltium",
         "type": [
             "acier",
@@ -971,7 +976,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 91,
+            "hp": 141,
             "attack": 90,
             "defense": 129,
             "special_attack": 90,
@@ -999,7 +1004,7 @@
             "Mawashi Geri"
         ],
         "stats": {
-            "hp": 91,
+            "hp": 141,
             "attack": 129,
             "defense": 90,
             "special_attack": 72,
@@ -1021,13 +1026,12 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/640.png",
         "attacks": [
-       
             "Coupe",
             "Double Pied",
             "Mawashi Geri"
         ],
         "stats": {
-            "hp": 91,
+            "hp": 141,
             "attack": 90,
             "defense": 72,
             "special_attack": 90,
@@ -1053,7 +1057,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 79,
+            "hp": 129,
             "attack": 115,
             "defense": 70,
             "special_attack": 125,
@@ -1081,7 +1085,7 @@
             "Tonnerre"
         ],
         "stats": {
-            "hp": 79,
+            "hp": 129,
             "attack": 115,
             "defense": 70,
             "special_attack": 125,
@@ -1108,7 +1112,7 @@
             "Colere"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 120,
             "defense": 100,
             "special_attack": 150,
@@ -1135,7 +1139,7 @@
             "Colere"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 150,
             "defense": 120,
             "special_attack": 120,
@@ -1157,13 +1161,12 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/645.png",
         "attacks": [
-
             "Vol",
             "Charge",
             "Seisme"
         ],
         "stats": {
-            "hp": 89,
+            "hp": 139,
             "attack": 125,
             "defense": 90,
             "special_attack": 115,
@@ -1186,12 +1189,11 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/646.png",
         "attacks": [
             "Coupe",
-            
             "Colere",
             "Laser Glace"
         ],
         "stats": {
-            "hp": 125,
+            "hp": 175,
             "attack": 130,
             "defense": 90,
             "special_attack": 130,
@@ -1218,7 +1220,7 @@
             "Double Pied"
         ],
         "stats": {
-            "hp": 91,
+            "hp": 141,
             "attack": 72,
             "defense": 90,
             "special_attack": 129,
@@ -1244,7 +1246,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 77,
             "defense": 77,
             "special_attack": 128,
@@ -1267,11 +1269,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/649.png",
         "attacks": [
             "Bourdon",
-        
             "Luminocanon"
         ],
         "stats": {
-            "hp": 71,
+            "hp": 121,
             "attack": 120,
             "defense": 95,
             "special_attack": 120,
@@ -1285,7 +1286,4 @@
             "file": "pas evo"
         }
     }
-
-
-
 ]

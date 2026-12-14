@@ -13,7 +13,7 @@
             "Tranche-Nuit"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 72,
             "defense": 35,
             "special_attack": 35,
@@ -41,7 +41,7 @@
             "Tranche-Nuit"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 82,
             "defense": 45,
             "special_attack": 45,
@@ -68,7 +68,7 @@
             "Ultimawashi"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 90,
             "defense": 45,
             "special_attack": 15,
@@ -94,7 +94,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 86,
             "defense": 67,
             "special_attack": 106,
@@ -120,7 +120,7 @@
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 58,
+            "hp": 108,
             "attack": 50,
             "defense": 145,
             "special_attack": 95,
@@ -147,7 +147,7 @@
             "Bourdon"
         ],
         "stats": {
-            "hp": 85,
+            "hp": 135,
             "attack": 60,
             "defense": 65,
             "special_attack": 135,

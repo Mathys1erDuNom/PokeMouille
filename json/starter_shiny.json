@@ -10,7 +10,7 @@
             "Eclair"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 65,
             "defense": 34,
             "special_attack": 40,
@@ -37,7 +37,7 @@
             "Tranche-Nuit"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 72,
             "defense": 35,
             "special_attack": 35,
@@ -63,7 +63,7 @@
             "Dracochoc"
         ],
         "stats": {
-            "hp": 58,
+            "hp": 108,
             "attack": 70,
             "defense": 45,
             "special_attack": 40,
@@ -89,7 +89,7 @@
             "Psyko"
         ],
         "stats": {
-            "hp": 28,
+            "hp": 78,
             "attack": 25,
             "defense": 25,
             "special_attack": 45,
@@ -115,7 +115,7 @@
             "Ultimapoing"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 80,
             "defense": 55,
             "special_attack": 25,
@@ -140,7 +140,7 @@
             "Poing Karate"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 80,
             "special_attack": 35,
             "speed": 35,
@@ -165,7 +165,7 @@
             "Fouet Lianes"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 30,
             "defense": 35,
             "special_attack": 50,

@@ -1,5 +1,5 @@
-[ 
-     {
+[
+    {
         "name": "Laporeille",
         "type": [
             "normal"
@@ -11,7 +11,7 @@
             "Poing Feu"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 66,
             "defense": 44,
             "special_attack": 44,
@@ -36,7 +36,7 @@
             "Dard-Venin"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 45,
             "defense": 35,
             "special_attack": 20,
@@ -61,7 +61,7 @@
             "Dard-Venin"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 35,
             "defense": 55,
             "special_attack": 25,
@@ -87,7 +87,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 70,
             "defense": 50,
             "special_attack": 100,
@@ -112,7 +112,7 @@
             "Dard-Venin"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 35,
             "defense": 55,
             "special_attack": 25,
@@ -139,7 +139,7 @@
             "Dard-Venin"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 50,
             "defense": 70,
             "special_attack": 50,
@@ -164,7 +164,7 @@
             "Fouet Lianes"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 30,
             "defense": 35,
             "special_attack": 50,
@@ -188,7 +188,7 @@
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 60,
             "defense": 60,
             "special_attack": 85,
@@ -201,7 +201,8 @@
             "name": "Magirêve",
             "file": "pokemon_gen4_normal.json"
         }
-    }, {
+    },
+    {
         "name": "Cornèbre",
         "type": [
             "tenebres",
@@ -214,7 +215,7 @@
             "Tranche-Nuit"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 85,
             "defense": 42,
             "special_attack": 85,
@@ -228,5 +229,4 @@
             "file": "pokemon_gen4_normal.json"
         }
     }
-
-]  
+]

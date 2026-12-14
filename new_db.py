@@ -415,6 +415,27 @@ def reparer_xp_evo_manquants():
     return corriges
 
 
+def modifier_pv_toutes_captures(delta: int) -> int:
+    """
+    Ajoute delta (négatif pour retirer) aux PV de chaque capture de tous les joueurs.
+    Les IV ne sont pas touchés. Les PV ne descendent pas sous 1.
+    Retourne le nombre de Pokémon modifiés.
+    """
+    cur.execute("""
+        UPDATE new_captures
+        SET stats = jsonb_set(stats, '{hp}', to_jsonb(GREATEST(1, (stats->>'hp')::int + %s)))
+        WHERE stats ? 'hp'
+        RETURNING user_id
+    """, (delta,))
+    user_ids = [row[0] for row in cur.fetchall()]
+    conn.commit()
+
+    from pokedex.new_pokedex import invalidate_new_pokedex_cache
+    for user_id in set(user_ids):
+        invalidate_new_pokedex_cache(user_id)
+    return len(user_ids)
+
+
 def setupxp(bot):
 
 
@@ -634,6 +655,13 @@ def setupxp(bot):
         """!reparer_xp — (Croco) Ajoute la barre d'XP aux Pokémon qui n'en ont pas."""
         corriges = reparer_xp_evo_manquants()
         await ctx.send(f"✅ Barre d'XP ajoutée à **{corriges}** Pokémon.")
+
+    @bot.command(name="modifier_pv")
+    @is_croco()
+    async def modifier_pv(ctx, delta: int):
+        """!modifier_pv <nombre> — (Croco) Ajoute (ou retire si négatif) des PV à tous les Pokémon de tous les joueurs."""
+        n = modifier_pv_toutes_captures(delta)
+        await ctx.send(f"✅ PV modifiés de {delta:+d} sur **{n}** Pokémon.")
 
     @bot.command(name="setxpevo")
     @commands.has_permissions(administrator=True)

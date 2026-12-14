@@ -10,7 +10,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 49,
             "special_attack": 65,
             "speed": 45,
@@ -29,7 +29,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 62,
             "special_attack": 80,
             "speed": 60,
@@ -49,7 +49,7 @@
             "Canon Graine"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 82,
             "special_attack": 100,
             "speed": 80,
@@ -68,7 +68,7 @@
             "Flammeche"
         ],
         "stats": {
-            "hp": 39,
+            "hp": 89,
             "attack": 52,
             "special_attack": 60,
             "speed": 65,
@@ -88,7 +88,7 @@
             "Lance-Flammes"
         ],
         "stats": {
-            "hp": 58,
+            "hp": 108,
             "attack": 64,
             "special_attack": 80,
             "speed": 80,
@@ -109,7 +109,7 @@
             "Dracochoc"
         ],
         "stats": {
-            "hp": 78,
+            "hp": 128,
             "attack": 84,
             "special_attack": 109,
             "speed": 100,
@@ -128,7 +128,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 44,
+            "hp": 94,
             "attack": 48,
             "special_attack": 50,
             "speed": 43,
@@ -148,7 +148,7 @@
             "Morsure"
         ],
         "stats": {
-            "hp": 59,
+            "hp": 109,
             "attack": 63,
             "special_attack": 65,
             "speed": 58,
@@ -168,7 +168,7 @@
             "Morsure"
         ],
         "stats": {
-            "hp": 79,
+            "hp": 129,
             "attack": 83,
             "special_attack": 85,
             "speed": 78,
@@ -187,7 +187,7 @@
             "Dard-Venin"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 30,
             "special_attack": 20,
             "speed": 45,
@@ -205,7 +205,7 @@
             "Armure"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 20,
             "special_attack": 25,
             "speed": 30,
@@ -220,12 +220,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/12.png",
         "attacks": [
- 
             "Vent Violent",
             "Piqure"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 45,
             "special_attack": 90,
             "speed": 70,
@@ -244,7 +243,7 @@
             "Picpic"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 35,
             "special_attack": 20,
             "speed": 50,
@@ -262,7 +261,7 @@
             "Armure"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 25,
             "special_attack": 25,
             "speed": 35,
@@ -278,11 +277,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/15.png",
         "attacks": [
             "Dard-Venin",
-       
             "Piqure"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 90,
             "special_attack": 45,
             "speed": 75,
@@ -301,7 +299,7 @@
             "Pique"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 45,
             "special_attack": 35,
             "speed": 56,
@@ -321,7 +319,7 @@
             "Cru-Aile"
         ],
         "stats": {
-            "hp": 63,
+            "hp": 113,
             "attack": 60,
             "special_attack": 50,
             "speed": 71,
@@ -341,7 +339,7 @@
             "Cru-Aile"
         ],
         "stats": {
-            "hp": 83,
+            "hp": 133,
             "attack": 80,
             "special_attack": 65,
             "speed": 101,
@@ -361,7 +359,7 @@
             "Queue de fer"
         ],
         "stats": {
-            "hp": 30,
+            "hp": 80,
             "attack": 56,
             "special_attack": 35,
             "speed": 72,
@@ -381,7 +379,7 @@
             "Queue de fer"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 81,
             "special_attack": 60,
             "speed": 97,
@@ -401,7 +399,7 @@
             "Cru-Aile"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 60,
             "special_attack": 31,
             "speed": 70,
@@ -421,7 +419,7 @@
             "Cru-Aile"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 90,
             "special_attack": 61,
             "speed": 100,
@@ -436,12 +434,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/23.png",
         "attacks": [
-        
             "Bomb-Beurk",
             "Charge"
         ],
         "stats": {
-            "hp": 35,
+            "hp": 85,
             "attack": 60,
             "special_attack": 65,
             "speed": 55,
@@ -456,13 +453,12 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/24.png",
         "attacks": [
-
             "Bomb-Beurk",
             "Charge",
             "Morsure"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 95,
             "special_attack": 80,
             "speed": 80,
@@ -481,7 +477,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 35,
+            "hp": 85,
             "attack": 55,
             "special_attack": 50,
             "speed": 90,
@@ -501,7 +497,7 @@
             "Tonnerre"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 90,
             "special_attack": 90,
             "speed": 110,
@@ -520,7 +516,7 @@
             "Boue-Bombe"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 75,
             "special_attack": 30,
             "speed": 40,
@@ -540,7 +536,7 @@
             "Tranche"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 100,
             "special_attack": 55,
             "speed": 65,
@@ -559,7 +555,7 @@
             "Piqure"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 47,
             "special_attack": 40,
             "speed": 41,
@@ -579,7 +575,7 @@
             "Bomb-Beurk"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 62,
             "special_attack": 55,
             "speed": 56,
@@ -598,11 +594,10 @@
             "Charge",
             "Piqure",
             "Bomb-Beurk",
-      
             "Seisme"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 92,
             "special_attack": 75,
             "speed": 85,
@@ -621,7 +616,7 @@
             "Piqure"
         ],
         "stats": {
-            "hp": 46,
+            "hp": 96,
             "attack": 57,
             "special_attack": 40,
             "speed": 50,
@@ -641,7 +636,7 @@
             "Bomb-Beurk"
         ],
         "stats": {
-            "hp": 61,
+            "hp": 111,
             "attack": 72,
             "special_attack": 55,
             "speed": 65,
@@ -663,7 +658,7 @@
             "Bomb-Beurk"
         ],
         "stats": {
-            "hp": 81,
+            "hp": 131,
             "attack": 102,
             "special_attack": 85,
             "speed": 95,
@@ -683,7 +678,7 @@
             "Pouvoir Lunaire"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 45,
             "special_attack": 60,
             "speed": 35,
@@ -699,12 +694,11 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/36.png",
         "attacks": [
             "Charge",
-    
             "Choc Psy",
             "Pouvoir Lunaire"
         ],
         "stats": {
-            "hp": 95,
+            "hp": 145,
             "attack": 70,
             "special_attack": 85,
             "speed": 60,
@@ -723,7 +717,7 @@
             "Flammeche"
         ],
         "stats": {
-            "hp": 38,
+            "hp": 88,
             "attack": 41,
             "special_attack": 50,
             "speed": 65,
@@ -743,7 +737,7 @@
             "Lance-Flammes"
         ],
         "stats": {
-            "hp": 73,
+            "hp": 123,
             "attack": 76,
             "special_attack": 81,
             "speed": 100,
@@ -759,12 +753,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/39.png",
         "attacks": [
-  
             "Pouvoir Lunaire",
             "Charge"
         ],
         "stats": {
-            "hp": 115,
+            "hp": 165,
             "attack": 45,
             "special_attack": 45,
             "speed": 20,
@@ -780,13 +773,12 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/40.png",
         "attacks": [
-   
             "Pouvoir Lunaire",
             "Charge",
             "Ecrasement"
         ],
         "stats": {
-            "hp": 140,
+            "hp": 190,
             "attack": 70,
             "special_attack": 75,
             "speed": 45,
@@ -804,10 +796,9 @@
         "attacks": [
             "Morsure",
             "Dard-Venin"
-        
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 45,
             "special_attack": 30,
             "speed": 55,
@@ -824,11 +815,10 @@
         "attacks": [
             "Morsure",
             "Dard-Venin",
-               
             "Cru-Aile"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 80,
             "special_attack": 65,
             "speed": 90,
@@ -848,7 +838,7 @@
             "Bomb-Beurk"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 52,
             "special_attack": 40,
             "speed": 35,
@@ -868,7 +858,7 @@
             "Bomb-Beurk"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 65,
             "special_attack": 60,
             "speed": 30,
@@ -889,7 +879,7 @@
             "Bomb-Beurk"
         ],
         "stats": {
-            "hp": 85,
+            "hp": 135,
             "attack": 80,
             "special_attack": 90,
             "speed": 50,
@@ -909,7 +899,7 @@
             "Piqure"
         ],
         "stats": {
-            "hp": 35,
+            "hp": 85,
             "attack": 70,
             "special_attack": 45,
             "speed": 25,
@@ -929,7 +919,7 @@
             "Piqure"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 95,
             "special_attack": 80,
             "speed": 30,
@@ -949,7 +939,7 @@
             "Piqure"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 25,
             "special_attack": 40,
             "speed": 50,
@@ -969,7 +959,7 @@
             "Piqure"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 60,
             "special_attack": 80,
             "speed": 65,
@@ -987,7 +977,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 55,
             "special_attack": 25,
             "speed": 35,
@@ -1003,11 +993,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/51.png",
         "attacks": [
             "Charge",
-           
             "Seisme"
         ],
         "stats": {
-            "hp": 85,
+            "hp": 135,
             "attack": 100,
             "special_attack": 50,
             "speed": 40,
@@ -1026,7 +1015,7 @@
             "Tranche"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 45,
             "special_attack": 40,
             "speed": 90,
@@ -1045,7 +1034,7 @@
             "Tranche"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 70,
             "special_attack": 65,
             "speed": 115,
@@ -1064,7 +1053,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 52,
             "special_attack": 65,
             "speed": 55,
@@ -1083,7 +1072,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 62,
             "special_attack": 80,
             "speed": 90,
@@ -1103,7 +1092,7 @@
             "Poing Karate"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 80,
             "special_attack": 35,
             "speed": 70,
@@ -1123,7 +1112,7 @@
             "Poing Karate"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 105,
             "special_attack": 60,
             "speed": 95,
@@ -1142,7 +1131,7 @@
             "Morsure"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 70,
             "special_attack": 60,
             "speed": 90,
@@ -1162,7 +1151,7 @@
             "Lance-Flammes"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 110,
             "special_attack": 100,
             "speed": 95,
@@ -1181,7 +1170,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 50,
             "special_attack": 40,
             "speed": 40,
@@ -1198,10 +1187,9 @@
         "attacks": [
             "Pistolet a O",
             "Charge"
-            
         ],
         "stats": {
-            "hp": 54,
+            "hp": 104,
             "attack": 63,
             "special_attack": 50,
             "speed": 50,
@@ -1219,11 +1207,10 @@
         "attacks": [
             "Pistolet a O",
             "Charge",
-            
             "Seisme"
         ],
         "stats": {
-            "hp": 79,
+            "hp": 129,
             "attack": 85,
             "special_attack": 65,
             "speed": 60,
@@ -1241,7 +1228,7 @@
             "Choc Psy"
         ],
         "stats": {
-            "hp": 25,
+            "hp": 75,
             "attack": 20,
             "special_attack": 105,
             "speed": 90,
@@ -1257,11 +1244,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/64.png",
         "attacks": [
             "Choc Psy",
-  
             "Psyko"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 35,
             "special_attack": 120,
             "speed": 105,
@@ -1277,11 +1263,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/65.png",
         "attacks": [
             "Choc Psy",
-         
             "Psyko"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 50,
             "special_attack": 135,
             "speed": 120,
@@ -1300,7 +1285,7 @@
             "Poing Karate"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 80,
             "special_attack": 35,
             "speed": 35,
@@ -1320,7 +1305,7 @@
             "Poing-Eclair"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 100,
             "special_attack": 50,
             "speed": 45,
@@ -1341,7 +1326,7 @@
             "Seisme"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 130,
             "special_attack": 65,
             "speed": 55,
@@ -1360,7 +1345,7 @@
             "Fouet Lianes"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 50,
             "special_attack": 75,
             "speed": 30,
@@ -1381,7 +1366,7 @@
             "Canon Graine"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 65,
             "special_attack": 90,
             "speed": 40,
@@ -1398,12 +1383,11 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/71.png",
         "attacks": [
             "Fouet Lianes",
-      
             "Canon Graine",
             "Bomb-Beurk"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 80,
             "special_attack": 100,
             "speed": 50,
@@ -1423,7 +1407,7 @@
             "Dard-Venin"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 40,
             "special_attack": 50,
             "speed": 70,
@@ -1443,7 +1427,7 @@
             "Dard-Venin"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 70,
             "special_attack": 80,
             "speed": 100,
@@ -1463,7 +1447,7 @@
             "Lance-Pierre"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 80,
             "special_attack": 30,
             "speed": 20,
@@ -1484,7 +1468,7 @@
             "Seisme"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 95,
             "special_attack": 45,
             "speed": 25,
@@ -1506,7 +1490,7 @@
             "Poing Karate"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 120,
             "special_attack": 55,
             "speed": 45,
@@ -1525,7 +1509,7 @@
             "Flammeche"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 85,
             "special_attack": 65,
             "speed": 90,
@@ -1545,7 +1529,7 @@
             "Lance-Flammes"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 100,
             "special_attack": 80,
             "speed": 105,
@@ -1565,7 +1549,7 @@
             "Choc Psy"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 65,
             "special_attack": 75,
             "speed": 15,
@@ -1585,7 +1569,7 @@
             "Choc Psy"
         ],
         "stats": {
-            "hp": 95,
+            "hp": 145,
             "attack": 75,
             "special_attack": 100,
             "speed": 30,
@@ -1605,7 +1589,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 25,
+            "hp": 75,
             "attack": 35,
             "special_attack": 95,
             "speed": 45,
@@ -1625,7 +1609,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 60,
             "special_attack": 120,
             "speed": 70,
@@ -1645,7 +1629,7 @@
             "Picpic"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 85,
             "special_attack": 60,
             "speed": 70,
@@ -1665,7 +1649,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 35,
+            "hp": 85,
             "attack": 85,
             "special_attack": 35,
             "speed": 75,
@@ -1686,7 +1670,7 @@
             "Cru-Aile"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 110,
             "special_attack": 60,
             "speed": 110,
@@ -1705,7 +1689,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 70,
             "special_attack": 70,
             "speed": 45,
@@ -1726,7 +1710,7 @@
             "Laser Glace"
         ],
         "stats": {
-            "hp": 130,
+            "hp": 180,
             "attack": 70,
             "special_attack": 80,
             "speed": 60,
@@ -1745,7 +1729,7 @@
             "Bomb-Beurk"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 65,
             "special_attack": 40,
             "speed": 35,
@@ -1765,7 +1749,7 @@
             "Lance-Flammes"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 95,
             "special_attack": 65,
             "speed": 45,
@@ -1784,7 +1768,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 30,
+            "hp": 80,
             "attack": 65,
             "special_attack": 40,
             "speed": 35,
@@ -1805,7 +1789,7 @@
             "Laser Glace"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 105,
             "special_attack": 65,
             "speed": 50,
@@ -1824,7 +1808,7 @@
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 30,
+            "hp": 80,
             "attack": 35,
             "special_attack": 100,
             "speed": 80,
@@ -1843,7 +1827,7 @@
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 50,
             "special_attack": 135,
             "speed": 105,
@@ -1861,11 +1845,10 @@
         "attacks": [
             "Balle Ombre",
             "Bomb-Beurk",
-       
             "Lance-Flammes"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 65,
             "special_attack": 150,
             "speed": 130,
@@ -1885,7 +1868,7 @@
             "Seisme"
         ],
         "stats": {
-            "hp": 35,
+            "hp": 85,
             "attack": 45,
             "special_attack": 30,
             "speed": 70,
@@ -1903,7 +1886,7 @@
             "Choc Psy"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 48,
             "special_attack": 43,
             "speed": 42,
@@ -1919,11 +1902,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/97.png",
         "attacks": [
             "Choc Psy",
-     
             "Psyko"
         ],
         "stats": {
-            "hp": 85,
+            "hp": 135,
             "attack": 73,
             "special_attack": 73,
             "speed": 67,
@@ -1942,7 +1924,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 30,
+            "hp": 80,
             "attack": 105,
             "special_attack": 25,
             "speed": 50,
@@ -1962,7 +1944,7 @@
             "Tranche"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 130,
             "special_attack": 50,
             "speed": 75,
@@ -1981,7 +1963,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 30,
             "special_attack": 55,
             "speed": 100,
@@ -2000,7 +1982,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 50,
             "special_attack": 80,
             "speed": 150,
@@ -2019,7 +2001,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 30,
+            "hp": 80,
             "attack": 25,
             "special_attack": 40,
             "speed": 20,
@@ -2040,7 +2022,7 @@
             "Fouet Lianes"
         ],
         "stats": {
-            "hp": 95,
+            "hp": 145,
             "attack": 95,
             "special_attack": 125,
             "speed": 30,
@@ -2059,7 +2041,7 @@
             "Tranche"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 80,
             "special_attack": 30,
             "speed": 35,
@@ -2079,7 +2061,7 @@
             "Seisme"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 110,
             "special_attack": 45,
             "speed": 45,
@@ -2098,7 +2080,7 @@
             "Pique"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 120,
             "special_attack": 35,
             "speed": 87,
@@ -2118,7 +2100,7 @@
             "Poing-Eclair"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 105,
             "special_attack": 60,
             "speed": 98,
@@ -2137,7 +2119,7 @@
             "Tranche"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 85,
             "special_attack": 70,
             "speed": 60,
@@ -2152,11 +2134,10 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/109.png",
         "attacks": [
-       
             "Bomb-Beurk"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 65,
             "special_attack": 40,
             "speed": 35,
@@ -2171,12 +2152,10 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/110.png",
         "attacks": [
-            
             "Bomb-Beurk"
-         
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 90,
             "special_attack": 75,
             "speed": 60,
@@ -2196,7 +2175,7 @@
             "Corps Perdu"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 85,
             "special_attack": 30,
             "speed": 25,
@@ -2217,7 +2196,7 @@
             "Seisme"
         ],
         "stats": {
-            "hp": 105,
+            "hp": 155,
             "attack": 130,
             "special_attack": 55,
             "speed": 40,
@@ -2233,11 +2212,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/113.png",
         "attacks": [
             "Charge",
-          
             "Pouvoir Lunaire"
         ],
         "stats": {
-            "hp": 250,
+            "hp": 300,
             "attack": 5,
             "special_attack": 35,
             "speed": 50,
@@ -2256,7 +2234,7 @@
             "Fouet Lianes"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 70,
             "special_attack": 40,
             "speed": 30,
@@ -2275,7 +2253,7 @@
             "Tranche"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 95,
             "special_attack": 70,
             "speed": 95,
@@ -2294,7 +2272,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 41,
+            "hp": 91,
             "attack": 64,
             "special_attack": 50,
             "speed": 50,
@@ -2314,7 +2292,7 @@
             "Laser Glace"
         ],
         "stats": {
-            "hp": 61,
+            "hp": 111,
             "attack": 84,
             "special_attack": 70,
             "speed": 70,
@@ -2332,7 +2310,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 60,
             "special_attack": 70,
             "speed": 60,
@@ -2348,11 +2326,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/119.png",
         "attacks": [
             "Pistolet a O",
-       
             "Laser Glace"
         ],
         "stats": {
-            "hp": 95,
+            "hp": 145,
             "attack": 95,
             "special_attack": 100,
             "speed": 70,
@@ -2372,7 +2349,7 @@
             "Choc Psy"
         ],
         "stats": {
-            "hp": 30,
+            "hp": 80,
             "attack": 45,
             "special_attack": 70,
             "speed": 55,
@@ -2393,7 +2370,7 @@
             "Psyko"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 75,
             "special_attack": 100,
             "speed": 85,
@@ -2412,7 +2389,7 @@
             "Choc Psy"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 45,
             "special_attack": 100,
             "speed": 90,
@@ -2432,7 +2409,7 @@
             "Tranche"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 110,
             "special_attack": 55,
             "speed": 85,
@@ -2452,7 +2429,7 @@
             "Choc Psy"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 50,
             "special_attack": 115,
             "speed": 95,
@@ -2471,7 +2448,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 83,
             "special_attack": 85,
             "speed": 105,
@@ -2490,7 +2467,7 @@
             "Poing Karate"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 95,
             "special_attack": 100,
             "speed": 93,
@@ -2511,7 +2488,7 @@
             "Poing Karate"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 130,
             "special_attack": 60,
             "speed": 75,
@@ -2530,7 +2507,7 @@
             "Tranche"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 100,
             "special_attack": 40,
             "speed": 110,
@@ -2548,7 +2525,7 @@
             "Trempette"
         ],
         "stats": {
-            "hp": 20,
+            "hp": 70,
             "attack": 10,
             "special_attack": 15,
             "speed": 80,
@@ -2569,7 +2546,7 @@
             "Dracochoc"
         ],
         "stats": {
-            "hp": 95,
+            "hp": 145,
             "attack": 125,
             "special_attack": 60,
             "speed": 81,
@@ -2589,7 +2566,7 @@
             "Laser Glace"
         ],
         "stats": {
-            "hp": 130,
+            "hp": 180,
             "attack": 85,
             "special_attack": 95,
             "speed": 60,
@@ -2607,7 +2584,7 @@
             "Transformation"
         ],
         "stats": {
-            "hp": 48,
+            "hp": 98,
             "attack": 48,
             "special_attack": 48,
             "speed": 48,
@@ -2626,7 +2603,7 @@
             "Morsure"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 55,
             "special_attack": 50,
             "speed": 55,
@@ -2645,7 +2622,7 @@
             "Morsure"
         ],
         "stats": {
-            "hp": 130,
+            "hp": 180,
             "attack": 65,
             "special_attack": 110,
             "speed": 60,
@@ -2664,7 +2641,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 65,
             "special_attack": 110,
             "speed": 130,
@@ -2683,7 +2660,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 130,
             "special_attack": 95,
             "speed": 110,
@@ -2702,7 +2679,7 @@
             "Choc Psy"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 60,
             "special_attack": 85,
             "speed": 40,
@@ -2722,7 +2699,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 35,
+            "hp": 85,
             "attack": 40,
             "special_attack": 90,
             "speed": 35,
@@ -2743,7 +2720,7 @@
             "Canon Graine"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 60,
             "special_attack": 125,
             "speed": 55,
@@ -2763,7 +2740,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 30,
+            "hp": 80,
             "attack": 80,
             "special_attack": 45,
             "speed": 55,
@@ -2784,7 +2761,7 @@
             "Tranche"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 115,
             "special_attack": 70,
             "speed": 80,
@@ -2805,7 +2782,7 @@
             "Seisme"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 105,
             "special_attack": 65,
             "speed": 130,
@@ -2825,7 +2802,7 @@
             "Giga Impact"
         ],
         "stats": {
-            "hp": 160,
+            "hp": 210,
             "attack": 110,
             "special_attack": 65,
             "speed": 30,
@@ -2846,7 +2823,7 @@
             "Vent Glace"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 85,
             "special_attack": 125,
             "speed": 85,
@@ -2864,11 +2841,10 @@
         "attacks": [
             "Eclair",
             "Cru-Aile",
-    
             "Tonnerre"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 90,
             "special_attack": 125,
             "speed": 100,
@@ -2889,7 +2865,7 @@
             "Lance-Flammes"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 100,
             "special_attack": 125,
             "speed": 90,
@@ -2908,7 +2884,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 41,
+            "hp": 91,
             "attack": 64,
             "special_attack": 50,
             "speed": 50,
@@ -2927,7 +2903,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 61,
+            "hp": 111,
             "attack": 84,
             "special_attack": 70,
             "speed": 70,
@@ -2948,7 +2924,7 @@
             "Vent Violent"
         ],
         "stats": {
-            "hp": 91,
+            "hp": 141,
             "attack": 134,
             "special_attack": 100,
             "speed": 80,
@@ -2968,7 +2944,7 @@
             "Aura Sphere"
         ],
         "stats": {
-            "hp": 106,
+            "hp": 156,
             "attack": 110,
             "special_attack": 154,
             "speed": 130,
@@ -2988,7 +2964,7 @@
             "Aura Sphere"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 100,
             "special_attack": 100,
             "speed": 100,
@@ -2996,7 +2972,6 @@
             "special_defense": 100
         }
     },
-
     {
         "name": "Germignon_shiny",
         "type": [
@@ -3004,12 +2979,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/152.png",
         "attacks": [
-            
             "Coupe",
             "Fouet Lianes"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 49,
             "defense": 65,
             "special_attack": 49,
@@ -3024,12 +2998,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/153.png",
         "attacks": [
-           
             "Coupe",
             "Fouet Lianes"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 62,
             "defense": 80,
             "special_attack": 63,
@@ -3044,12 +3017,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/154.png",
         "attacks": [
-    
             "Coupe",
             "Fouet Lianes"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 82,
             "defense": 100,
             "special_attack": 83,
@@ -3065,11 +3037,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/155.png",
         "attacks": [
             "Coupe",
-          
             "Coup dBoule"
         ],
         "stats": {
-            "hp": 39,
+            "hp": 89,
             "attack": 52,
             "defense": 43,
             "special_attack": 60,
@@ -3085,11 +3056,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/156.png",
         "attacks": [
             "Coupe",
-            
             "Coup dBoule"
         ],
         "stats": {
-            "hp": 58,
+            "hp": 108,
             "attack": 64,
             "defense": 58,
             "special_attack": 80,
@@ -3109,7 +3079,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 78,
+            "hp": 128,
             "attack": 84,
             "defense": 78,
             "special_attack": 109,
@@ -3129,7 +3099,7 @@
             "Griffe"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 65,
             "defense": 64,
             "special_attack": 44,
@@ -3149,7 +3119,7 @@
             "Griffe"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 80,
             "defense": 80,
             "special_attack": 59,
@@ -3169,7 +3139,7 @@
             "Griffe"
         ],
         "stats": {
-            "hp": 85,
+            "hp": 135,
             "attack": 105,
             "defense": 100,
             "special_attack": 79,
@@ -3187,7 +3157,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 35,
+            "hp": 85,
             "attack": 46,
             "defense": 34,
             "special_attack": 35,
@@ -3205,7 +3175,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 85,
+            "hp": 135,
             "attack": 76,
             "defense": 64,
             "special_attack": 45,
@@ -3225,7 +3195,7 @@
             "Tranche-Nuit"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 30,
             "defense": 30,
             "special_attack": 36,
@@ -3245,7 +3215,7 @@
             "Tranche-Nuit"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 50,
             "defense": 50,
             "special_attack": 86,
@@ -3265,7 +3235,7 @@
             "Ultimapoing"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 20,
             "defense": 30,
             "special_attack": 40,
@@ -3286,7 +3256,7 @@
             "Poing Glace"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 35,
             "defense": 50,
             "special_attack": 55,
@@ -3306,7 +3276,7 @@
             "Dard-Venin"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 60,
             "defense": 40,
             "special_attack": 40,
@@ -3322,12 +3292,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/168.png",
         "attacks": [
-          
             "Charge",
             "Dard-Venin"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 90,
             "defense": 70,
             "special_attack": 60,
@@ -3348,7 +3317,7 @@
             "Dard-Venin"
         ],
         "stats": {
-            "hp": 85,
+            "hp": 135,
             "attack": 90,
             "defense": 80,
             "special_attack": 70,
@@ -3368,7 +3337,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 38,
             "defense": 38,
             "special_attack": 56,
@@ -3389,7 +3358,7 @@
             "Tonnerre"
         ],
         "stats": {
-            "hp": 125,
+            "hp": 175,
             "attack": 58,
             "defense": 58,
             "special_attack": 76,
@@ -3405,11 +3374,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/172.png",
         "attacks": [
             "Torgnoles",
-           
             "Poing Eclair"
         ],
         "stats": {
-            "hp": 20,
+            "hp": 70,
             "attack": 40,
             "defense": 15,
             "special_attack": 35,
@@ -3429,7 +3397,7 @@
             "Ultimawashi"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 25,
             "defense": 28,
             "special_attack": 45,
@@ -3446,11 +3414,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/174.png",
         "attacks": [
             "EcraseFace",
-         
             "Ultimawashi"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 30,
             "defense": 15,
             "special_attack": 40,
@@ -3466,10 +3433,9 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/175.png",
         "attacks": [
             "EcraseFace"
-           
         ],
         "stats": {
-            "hp": 35,
+            "hp": 85,
             "attack": 20,
             "defense": 65,
             "special_attack": 40,
@@ -3489,7 +3455,7 @@
             "Ultimapoing"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 40,
             "defense": 85,
             "special_attack": 80,
@@ -3505,11 +3471,10 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/177.png",
         "attacks": [
-            
             "Picpic"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 50,
             "defense": 45,
             "special_attack": 70,
@@ -3525,12 +3490,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/178.png",
         "attacks": [
-            
             "Charge",
             "Picpic"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 75,
             "defense": 70,
             "special_attack": 95,
@@ -3545,12 +3509,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/179.png",
         "attacks": [
-       
             "Coup dBoule",
             "Charge"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 40,
             "defense": 40,
             "special_attack": 65,
@@ -3569,7 +3532,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 55,
             "defense": 55,
             "special_attack": 80,
@@ -3588,7 +3551,7 @@
             "Tonnerre"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 75,
             "defense": 85,
             "special_attack": 115,
@@ -3603,11 +3566,10 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/182.png",
         "attacks": [
-            
             "Coupe"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 80,
             "defense": 95,
             "special_attack": 90,
@@ -3628,7 +3590,7 @@
             "Souplesse"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 20,
             "defense": 50,
             "special_attack": 20,
@@ -3650,7 +3612,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 50,
             "defense": 80,
             "special_attack": 60,
@@ -3669,7 +3631,7 @@
             "Seisme"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 100,
             "defense": 115,
             "special_attack": 30,
@@ -3689,7 +3651,7 @@
             "Ultimapoing"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 75,
             "defense": 75,
             "special_attack": 90,
@@ -3705,11 +3667,10 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/187.png",
         "attacks": [
-         
             "Coup dBoule"
         ],
         "stats": {
-            "hp": 35,
+            "hp": 85,
             "attack": 35,
             "defense": 40,
             "special_attack": 35,
@@ -3725,12 +3686,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/188.png",
         "attacks": [
-        
             "Coup dBoule",
             "Charge"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 45,
             "defense": 50,
             "special_attack": 45,
@@ -3746,12 +3706,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/189.png",
         "attacks": [
-            
             "Coup dBoule",
             "Charge"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 55,
             "defense": 70,
             "special_attack": 55,
@@ -3770,7 +3729,7 @@
             "Ultimapoing"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 70,
             "defense": 55,
             "special_attack": 40,
@@ -3785,12 +3744,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/191.png",
         "attacks": [
-    
             "Coupe",
             "Charge"
         ],
         "stats": {
-            "hp": 30,
+            "hp": 80,
             "attack": 30,
             "defense": 30,
             "special_attack": 30,
@@ -3808,7 +3766,7 @@
             "EcraseFace"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 75,
             "defense": 55,
             "special_attack": 105,
@@ -3824,12 +3782,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/193.png",
         "attacks": [
-       
             "Tornade",
             "Cru-Ailes"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 65,
             "defense": 45,
             "special_attack": 75,
@@ -3849,7 +3806,7 @@
             "Souplesse"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 45,
             "defense": 45,
             "special_attack": 25,
@@ -3870,7 +3827,7 @@
             "Souplesse"
         ],
         "stats": {
-            "hp": 95,
+            "hp": 145,
             "attack": 85,
             "defense": 85,
             "special_attack": 65,
@@ -3887,10 +3844,9 @@
         "attacks": [
             "Psyko",
             "Coupe"
-            
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 65,
             "defense": 60,
             "special_attack": 130,
@@ -3905,12 +3861,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/197.png",
         "attacks": [
-            
             "Coupe",
             "Morsure"
         ],
         "stats": {
-            "hp": 95,
+            "hp": 145,
             "attack": 65,
             "defense": 110,
             "special_attack": 60,
@@ -3929,10 +3884,9 @@
             "Tornade",
             "Cru-Ailes",
             "Tranche-Nuit"
-            
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 85,
             "defense": 42,
             "special_attack": 85,
@@ -3953,7 +3907,7 @@
             "Psyko"
         ],
         "stats": {
-            "hp": 95,
+            "hp": 145,
             "attack": 75,
             "defense": 80,
             "special_attack": 100,
@@ -3971,7 +3925,7 @@
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 60,
             "defense": 60,
             "special_attack": 85,
@@ -3989,7 +3943,7 @@
             "Puissance Cachee"
         ],
         "stats": {
-            "hp": 48,
+            "hp": 98,
             "attack": 72,
             "defense": 48,
             "special_attack": 72,
@@ -4004,12 +3958,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/202.png",
         "attacks": [
-            
             "Charge",
             "Psyko"
         ],
         "stats": {
-            "hp": 190,
+            "hp": 240,
             "attack": 33,
             "defense": 58,
             "special_attack": 33,
@@ -4030,7 +3983,7 @@
             "Double Pied"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 80,
             "defense": 65,
             "special_attack": 90,
@@ -4050,7 +4003,7 @@
             "Plaquage"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 65,
             "defense": 90,
             "special_attack": 35,
@@ -4071,7 +4024,7 @@
             "Plaquage"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 90,
             "defense": 140,
             "special_attack": 60,
@@ -4086,12 +4039,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/206.png",
         "attacks": [
-       
             "Coup dBoule",
             "Plaquage"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 70,
             "defense": 70,
             "special_attack": 65,
@@ -4110,10 +4062,9 @@
             "Guillotine",
             "Coupe-Vent",
             "Seisme"
-           
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 75,
             "defense": 105,
             "special_attack": 35,
@@ -4134,7 +4085,7 @@
             "Souplesse"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 85,
             "defense": 200,
             "special_attack": 55,
@@ -4149,12 +4100,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/209.png",
         "attacks": [
-       
             "Charge",
             "Pouvoir Lunaire"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 80,
             "defense": 50,
             "special_attack": 40,
@@ -4173,7 +4123,7 @@
             "Pouvoir Lunaire"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 120,
             "defense": 75,
             "special_attack": 60,
@@ -4189,12 +4139,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/211.png",
         "attacks": [
-       
             "Coup dBoule",
             "Charge"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 95,
             "defense": 85,
             "special_attack": 55,
@@ -4211,11 +4160,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/212.png",
         "attacks": [
             "Coupe-Vent",
-       
             "Coupe"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 130,
             "defense": 100,
             "special_attack": 55,
@@ -4231,12 +4179,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/213.png",
         "attacks": [
-           
             "Coup dBoule",
             "Plaquage"
         ],
         "stats": {
-            "hp": 20,
+            "hp": 70,
             "attack": 10,
             "defense": 230,
             "special_attack": 10,
@@ -4252,13 +4199,13 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/214.png",
         "attacks": [
-           "Seisme",
-           "Poing Karate",
+            "Seisme",
+            "Poing Karate",
             "Coupe",
             "Coup dBoule"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 125,
             "defense": 75,
             "special_attack": 40,
@@ -4280,7 +4227,7 @@
             "Guillotine"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 95,
             "defense": 55,
             "special_attack": 35,
@@ -4298,7 +4245,7 @@
             "charge"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 80,
             "defense": 50,
             "special_attack": 50,
@@ -4318,7 +4265,7 @@
             "Poing Feu"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 130,
             "defense": 75,
             "special_attack": 75,
@@ -4334,11 +4281,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/218.png",
         "attacks": [
             "Plaquage",
-         
             "Lance-Flammes"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 40,
             "defense": 40,
             "special_attack": 70,
@@ -4355,11 +4301,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/219.png",
         "attacks": [
             "Plaquage",
-            
             "Lance-Flammes"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 50,
             "defense": 120,
             "special_attack": 90,
@@ -4380,7 +4325,7 @@
             "Plaquage"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 50,
             "defense": 40,
             "special_attack": 30,
@@ -4402,7 +4347,7 @@
             "Laser Glace"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 100,
             "defense": 80,
             "special_attack": 60,
@@ -4424,7 +4369,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 55,
             "defense": 95,
             "special_attack": 65,
@@ -4443,7 +4388,7 @@
             "charge"
         ],
         "stats": {
-            "hp": 35,
+            "hp": 85,
             "attack": 65,
             "defense": 35,
             "special_attack": 65,
@@ -4462,7 +4407,7 @@
             "charge"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 105,
             "defense": 75,
             "special_attack": 105,
@@ -4482,7 +4427,7 @@
             "Poing Glace"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 55,
             "defense": 45,
             "special_attack": 65,
@@ -4503,7 +4448,7 @@
             "Coup dBoule"
         ],
         "stats": {
-            "hp": 85,
+            "hp": 135,
             "attack": 40,
             "defense": 70,
             "special_attack": 80,
@@ -4519,12 +4464,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/227.png",
         "attacks": [
-          
             "Coupe",
             "Cru-Ailes"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 80,
             "defense": 140,
             "special_attack": 40,
@@ -4545,7 +4489,7 @@
             "Lance-Flammes"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 60,
             "defense": 30,
             "special_attack": 80,
@@ -4566,7 +4510,7 @@
             "Lance-Flammes"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 90,
             "defense": 50,
             "special_attack": 110,
@@ -4586,7 +4530,7 @@
             "charge"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 95,
             "defense": 95,
             "special_attack": 95,
@@ -4606,7 +4550,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 60,
             "defense": 60,
             "special_attack": 40,
@@ -4626,7 +4570,7 @@
             "Koud’Korne"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 120,
             "defense": 120,
             "special_attack": 60,
@@ -4646,7 +4590,7 @@
             "Damocles"
         ],
         "stats": {
-            "hp": 85,
+            "hp": 135,
             "attack": 80,
             "defense": 90,
             "special_attack": 105,
@@ -4666,7 +4610,7 @@
             "Pied Saute"
         ],
         "stats": {
-            "hp": 73,
+            "hp": 123,
             "attack": 95,
             "defense": 62,
             "special_attack": 85,
@@ -4684,7 +4628,7 @@
             "Gribouille"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 20,
             "defense": 35,
             "special_attack": 20,
@@ -4704,7 +4648,7 @@
             "Coup dBoule"
         ],
         "stats": {
-            "hp": 35,
+            "hp": 85,
             "attack": 35,
             "defense": 35,
             "special_attack": 35,
@@ -4724,7 +4668,7 @@
             "Mawashi Geri"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 95,
             "defense": 95,
             "special_attack": 35,
@@ -4745,7 +4689,7 @@
             "Poing Glace"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 30,
             "defense": 15,
             "special_attack": 85,
@@ -4764,7 +4708,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 63,
             "defense": 37,
             "special_attack": 65,
@@ -4783,7 +4727,7 @@
             "Poing Feu"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 75,
             "defense": 37,
             "special_attack": 70,
@@ -4802,7 +4746,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 95,
+            "hp": 145,
             "attack": 80,
             "defense": 105,
             "special_attack": 40,
@@ -4822,7 +4766,7 @@
             "Ultimapoing"
         ],
         "stats": {
-            "hp": 255,
+            "hp": 305,
             "attack": 10,
             "defense": 10,
             "special_attack": 75,
@@ -4843,7 +4787,7 @@
             "Morsure"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 85,
             "defense": 75,
             "special_attack": 115,
@@ -4864,7 +4808,7 @@
             "Lance-Flammes"
         ],
         "stats": {
-            "hp": 115,
+            "hp": 165,
             "attack": 115,
             "defense": 85,
             "special_attack": 90,
@@ -4885,7 +4829,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 75,
             "defense": 115,
             "special_attack": 90,
@@ -4906,7 +4850,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 64,
             "defense": 50,
             "special_attack": 45,
@@ -4927,7 +4871,7 @@
             "Plaquage"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 84,
             "defense": 70,
             "special_attack": 65,
@@ -4949,7 +4893,7 @@
             "Lame de Roc"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 134,
             "defense": 110,
             "special_attack": 95,
@@ -4971,7 +4915,7 @@
             "Seisme"
         ],
         "stats": {
-            "hp": 106,
+            "hp": 156,
             "attack": 90,
             "defense": 130,
             "special_attack": 90,
@@ -4993,7 +4937,7 @@
             "Meteore"
         ],
         "stats": {
-            "hp": 106,
+            "hp": 156,
             "attack": 130,
             "defense": 90,
             "special_attack": 110,
@@ -5009,14 +4953,13 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/251.png",
         "attacks": [
-           
             "Psyko",
             "Canon Graine",
             "Tempete Verte",
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 100,
             "defense": 100,
             "special_attack": 100,
@@ -5034,7 +4977,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 45,
             "defense": 35,
             "special_attack": 65,
@@ -5053,7 +4996,7 @@
             "Canon Graine"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 65,
             "defense": 45,
             "special_attack": 85,
@@ -5073,7 +5016,7 @@
             "Canon Graine"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 85,
             "defense": 65,
             "special_attack": 105,
@@ -5088,11 +5031,10 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/255.png",
         "attacks": [
-            
             "Griffe"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 60,
             "defense": 40,
             "special_attack": 70,
@@ -5110,10 +5052,9 @@
         "attacks": [
             "Ultimapoing",
             "Poing Feu"
-          
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 85,
             "defense": 60,
             "special_attack": 85,
@@ -5134,7 +5075,7 @@
             "Poing Eclair"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 120,
             "defense": 70,
             "special_attack": 110,
@@ -5154,7 +5095,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 70,
             "defense": 50,
             "special_attack": 50,
@@ -5171,11 +5112,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/259.png",
         "attacks": [
             "Pistolet a O",
-     
             "Ecrasement"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 85,
             "defense": 70,
             "special_attack": 60,
@@ -5196,7 +5136,7 @@
             "Ecrasement"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 110,
             "defense": 90,
             "special_attack": 85,
@@ -5211,12 +5151,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/261.png",
         "attacks": [
-       
             "Morsure",
             "Charge"
         ],
         "stats": {
-            "hp": 35,
+            "hp": 85,
             "attack": 55,
             "defense": 35,
             "special_attack": 30,
@@ -5235,7 +5174,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 90,
             "defense": 70,
             "special_attack": 60,
@@ -5251,11 +5190,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/263.png",
         "attacks": [
             "Coupe",
-            
             "Coup d’Boule"
         ],
         "stats": {
-            "hp": 38,
+            "hp": 88,
             "attack": 30,
             "defense": 41,
             "special_attack": 30,
@@ -5271,11 +5209,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/264.png",
         "attacks": [
             "Coupe",
-            
             "Coup d’Boule"
         ],
         "stats": {
-            "hp": 78,
+            "hp": 128,
             "attack": 70,
             "defense": 61,
             "special_attack": 50,
@@ -5294,7 +5231,7 @@
             "Dard-Venin"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 45,
             "defense": 35,
             "special_attack": 20,
@@ -5313,7 +5250,7 @@
             "Dard-Venin"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 35,
             "defense": 55,
             "special_attack": 25,
@@ -5330,11 +5267,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/267.png",
         "attacks": [
             "Tornade",
-            
             "Charge"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 70,
             "defense": 50,
             "special_attack": 100,
@@ -5353,7 +5289,7 @@
             "Dard-Venin"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 35,
             "defense": 55,
             "special_attack": 25,
@@ -5370,11 +5306,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/269.png",
         "attacks": [
             "Tornade",
-            
             "Charge"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 50,
             "defense": 70,
             "special_attack": 50,
@@ -5390,13 +5325,12 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/270.png",
         "attacks": [
-        
             "Coup d’Boule",
             "Plaquage",
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 30,
             "defense": 30,
             "special_attack": 40,
@@ -5416,7 +5350,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 50,
             "defense": 50,
             "special_attack": 60,
@@ -5437,7 +5371,7 @@
             "Poing Glace"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 70,
             "defense": 70,
             "special_attack": 90,
@@ -5453,11 +5387,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/273.png",
         "attacks": [
             "Coupe-Vent",
-      
             "Coup d’Boule"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 40,
             "defense": 50,
             "special_attack": 30,
@@ -5477,7 +5410,7 @@
             "Coupe-Vent"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 70,
             "defense": 40,
             "special_attack": 60,
@@ -5494,11 +5427,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/275.png",
         "attacks": [
             "Ecras’Face",
-          
             "Coupe"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 100,
             "defense": 60,
             "special_attack": 90,
@@ -5518,7 +5450,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 55,
             "defense": 30,
             "special_attack": 30,
@@ -5535,11 +5467,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/277.png",
         "attacks": [
             "Cru-Aile",
-          
             "Charge"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 85,
             "defense": 60,
             "special_attack": 75,
@@ -5560,7 +5491,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 30,
             "defense": 30,
             "special_attack": 55,
@@ -5581,7 +5512,7 @@
             "Plaquage"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 50,
             "defense": 100,
             "special_attack": 95,
@@ -5601,7 +5532,7 @@
             "Pouvoir Lunaire"
         ],
         "stats": {
-            "hp": 28,
+            "hp": 78,
             "attack": 25,
             "defense": 25,
             "special_attack": 45,
@@ -5621,7 +5552,7 @@
             "Psyko"
         ],
         "stats": {
-            "hp": 38,
+            "hp": 88,
             "attack": 35,
             "defense": 35,
             "special_attack": 65,
@@ -5641,7 +5572,7 @@
             "Psyko"
         ],
         "stats": {
-            "hp": 68,
+            "hp": 118,
             "attack": 65,
             "defense": 65,
             "special_attack": 125,
@@ -5661,7 +5592,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 30,
             "defense": 32,
             "special_attack": 50,
@@ -5678,11 +5609,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/284.png",
         "attacks": [
             "Tornade",
-            
             "Charge"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 60,
             "defense": 62,
             "special_attack": 100,
@@ -5697,12 +5627,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/285.png",
         "attacks": [
-       
             "Coup d’Boule",
             "Charge"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 40,
             "defense": 60,
             "special_attack": 40,
@@ -5723,7 +5652,7 @@
             "Canon Graine"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 130,
             "defense": 80,
             "special_attack": 60,
@@ -5741,7 +5670,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 60,
             "defense": 60,
             "special_attack": 35,
@@ -5760,7 +5689,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 80,
             "defense": 80,
             "special_attack": 55,
@@ -5779,7 +5708,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 150,
+            "hp": 200,
             "attack": 160,
             "defense": 100,
             "special_attack": 95,
@@ -5800,7 +5729,7 @@
             "Tornade"
         ],
         "stats": {
-            "hp": 31,
+            "hp": 81,
             "attack": 45,
             "defense": 90,
             "special_attack": 30,
@@ -5817,11 +5746,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/291.png",
         "attacks": [
             "Griffe",
-       
             "Coupe"
         ],
         "stats": {
-            "hp": 61,
+            "hp": 111,
             "attack": 90,
             "defense": 45,
             "special_attack": 50,
@@ -5839,10 +5767,9 @@
         "attacks": [
             "Griffe",
             "Coupe"
-            
         ],
         "stats": {
-            "hp": 1,
+            "hp": 51,
             "attack": 90,
             "defense": 45,
             "special_attack": 30,
@@ -5861,7 +5788,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 64,
+            "hp": 114,
             "attack": 51,
             "defense": 23,
             "special_attack": 51,
@@ -5881,7 +5808,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 84,
+            "hp": 134,
             "attack": 71,
             "defense": 43,
             "special_attack": 71,
@@ -5901,7 +5828,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 104,
+            "hp": 154,
             "attack": 91,
             "defense": 63,
             "special_attack": 91,
@@ -5921,7 +5848,7 @@
             "Poing Glace"
         ],
         "stats": {
-            "hp": 72,
+            "hp": 122,
             "attack": 60,
             "defense": 30,
             "special_attack": 20,
@@ -5941,7 +5868,7 @@
             "Poing Glace"
         ],
         "stats": {
-            "hp": 144,
+            "hp": 194,
             "attack": 120,
             "defense": 60,
             "special_attack": 40,
@@ -5963,7 +5890,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 20,
             "defense": 40,
             "special_attack": 20,
@@ -5982,7 +5909,7 @@
             "Jet de Pierre"
         ],
         "stats": {
-            "hp": 30,
+            "hp": 80,
             "attack": 45,
             "defense": 135,
             "special_attack": 45,
@@ -6002,7 +5929,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 45,
             "defense": 45,
             "special_attack": 35,
@@ -6022,7 +5949,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 65,
             "defense": 65,
             "special_attack": 55,
@@ -6041,7 +5968,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 75,
             "defense": 75,
             "special_attack": 65,
@@ -6061,7 +5988,7 @@
             "Marelle"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 85,
             "defense": 85,
             "special_attack": 55,
@@ -6082,7 +6009,7 @@
             "Coup d’Boule"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 70,
             "defense": 100,
             "special_attack": 40,
@@ -6103,7 +6030,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 90,
             "defense": 140,
             "special_attack": 50,
@@ -6124,7 +6051,7 @@
             "Queue de fer"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 110,
             "defense": 180,
             "special_attack": 60,
@@ -6145,7 +6072,7 @@
             "Poing Feu"
         ],
         "stats": {
-            "hp": 30,
+            "hp": 80,
             "attack": 40,
             "defense": 55,
             "special_attack": 40,
@@ -6166,7 +6093,7 @@
             "Poing Feu"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 60,
             "defense": 75,
             "special_attack": 60,
@@ -6186,7 +6113,7 @@
             "Plaquage"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 45,
             "defense": 40,
             "special_attack": 65,
@@ -6207,7 +6134,7 @@
             "Tonnerre"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 75,
             "defense": 60,
             "special_attack": 105,
@@ -6225,7 +6152,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 50,
             "defense": 40,
             "special_attack": 85,
@@ -6243,7 +6170,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 40,
             "defense": 50,
             "special_attack": 75,
@@ -6261,7 +6188,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 73,
             "defense": 75,
             "special_attack": 47,
@@ -6279,7 +6206,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 47,
             "defense": 75,
             "special_attack": 73,
@@ -6295,12 +6222,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/315.png",
         "attacks": [
-            
             "Dard-Venin",
             "Fouet Lianes"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 60,
             "defense": 45,
             "special_attack": 100,
@@ -6318,7 +6244,7 @@
             "Ecras’Face"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 43,
             "defense": 53,
             "special_attack": 43,
@@ -6336,7 +6262,7 @@
             "Dard-Venin"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 73,
             "defense": 83,
             "special_attack": 73,
@@ -6357,7 +6283,7 @@
             "Morsure"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 90,
             "defense": 20,
             "special_attack": 65,
@@ -6378,7 +6304,7 @@
             "Morsure"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 120,
             "defense": 40,
             "special_attack": 95,
@@ -6397,7 +6323,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 130,
+            "hp": 180,
             "attack": 70,
             "defense": 35,
             "special_attack": 70,
@@ -6416,7 +6342,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 170,
+            "hp": 220,
             "attack": 90,
             "defense": 45,
             "special_attack": 90,
@@ -6437,7 +6363,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 60,
             "defense": 40,
             "special_attack": 65,
@@ -6459,7 +6385,7 @@
             "Lance-Flammes"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 100,
             "defense": 70,
             "special_attack": 105,
@@ -6480,7 +6406,7 @@
             "Lance-Flammes"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 85,
             "defense": 140,
             "special_attack": 85,
@@ -6498,7 +6424,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 25,
             "defense": 35,
             "special_attack": 70,
@@ -6516,7 +6442,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 45,
             "defense": 65,
             "special_attack": 90,
@@ -6534,7 +6460,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 60,
             "defense": 60,
             "special_attack": 60,
@@ -6553,7 +6479,7 @@
             "Jet de Pierre"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 100,
             "defense": 45,
             "special_attack": 45,
@@ -6572,7 +6498,7 @@
             "Jet de Pierre"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 70,
             "defense": 50,
             "special_attack": 50,
@@ -6593,7 +6519,7 @@
             "Poing Eclair"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 100,
             "defense": 80,
             "special_attack": 80,
@@ -6609,10 +6535,9 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/331.png",
         "attacks": [
             "Fouet Lianes"
-          
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 85,
             "defense": 40,
             "special_attack": 85,
@@ -6631,7 +6556,7 @@
             "Fouet Lianes"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 115,
             "defense": 60,
             "special_attack": 115,
@@ -6647,12 +6572,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/333.png",
         "attacks": [
-            
             "Chage",
             "Cru-Aile"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 40,
             "defense": 60,
             "special_attack": 40,
@@ -6668,12 +6592,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/334.png",
         "attacks": [
-        
             "Chage",
             "Cru-Aile"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 70,
             "defense": 90,
             "special_attack": 70,
@@ -6689,11 +6612,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/335.png",
         "attacks": [
             "Tranche",
-            
             "Charge"
         ],
         "stats": {
-            "hp": 73,
+            "hp": 123,
             "attack": 115,
             "defense": 60,
             "special_attack": 60,
@@ -6708,12 +6630,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/336.png",
         "attacks": [
-  
             "Chage",
             "Dard-Venin"
         ],
         "stats": {
-            "hp": 73,
+            "hp": 123,
             "attack": 100,
             "defense": 60,
             "special_attack": 100,
@@ -6731,10 +6652,9 @@
         "attacks": [
             "Charge",
             "Jet de Pierre"
-            
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 55,
             "defense": 65,
             "special_attack": 95,
@@ -6750,12 +6670,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/338.png",
         "attacks": [
-    
             "Charge",
             "Jet de Pierre"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 95,
             "defense": 85,
             "special_attack": 55,
@@ -6776,7 +6695,7 @@
             "Mania"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 48,
             "defense": 43,
             "special_attack": 46,
@@ -6797,7 +6716,7 @@
             "Belier"
         ],
         "stats": {
-            "hp": 110,
+            "hp": 160,
             "attack": 78,
             "defense": 73,
             "special_attack": 76,
@@ -6816,7 +6735,7 @@
             "Guillotine"
         ],
         "stats": {
-            "hp": 43,
+            "hp": 93,
             "attack": 80,
             "defense": 65,
             "special_attack": 50,
@@ -6836,7 +6755,7 @@
             "Guillotine"
         ],
         "stats": {
-            "hp": 63,
+            "hp": 113,
             "attack": 120,
             "defense": 85,
             "special_attack": 90,
@@ -6857,7 +6776,7 @@
             "Laser Glace"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 40,
             "defense": 55,
             "special_attack": 40,
@@ -6878,7 +6797,7 @@
             "Laser Glace"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 70,
             "defense": 105,
             "special_attack": 70,
@@ -6894,12 +6813,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/345.png",
         "attacks": [
-    
             "Etreinte",
             "Plaquage"
         ],
         "stats": {
-            "hp": 66,
+            "hp": 116,
             "attack": 41,
             "defense": 77,
             "special_attack": 61,
@@ -6915,12 +6833,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/346.png",
         "attacks": [
-           
             "Etreinte",
             "Coup d’Boule"
         ],
         "stats": {
-            "hp": 86,
+            "hp": 136,
             "attack": 81,
             "defense": 97,
             "special_attack": 81,
@@ -6937,11 +6854,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/347.png",
         "attacks": [
             "Griffe",
-
             "Coupe"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 95,
             "defense": 50,
             "special_attack": 40,
@@ -6958,11 +6874,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/348.png",
         "attacks": [
             "Griffe",
-          
             "Coupe"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 125,
             "defense": 100,
             "special_attack": 70,
@@ -6981,7 +6896,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 20,
+            "hp": 70,
             "attack": 15,
             "defense": 20,
             "special_attack": 10,
@@ -7000,7 +6915,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 95,
+            "hp": 145,
             "attack": 60,
             "defense": 79,
             "special_attack": 100,
@@ -7020,7 +6935,7 @@
             "Plaquage"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 70,
             "defense": 70,
             "special_attack": 70,
@@ -7040,7 +6955,7 @@
             "Poing Glace"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 90,
             "defense": 70,
             "special_attack": 60,
@@ -7060,7 +6975,7 @@
             "Damocles"
         ],
         "stats": {
-            "hp": 44,
+            "hp": 94,
             "attack": 75,
             "defense": 35,
             "special_attack": 63,
@@ -7075,12 +6990,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/354.png",
         "attacks": [
-       
             "Coup d’Boule",
             "Plaquage"
         ],
         "stats": {
-            "hp": 64,
+            "hp": 114,
             "attack": 115,
             "defense": 65,
             "special_attack": 83,
@@ -7099,7 +7013,7 @@
             "Frappe Psy"
         ],
         "stats": {
-            "hp": 20,
+            "hp": 70,
             "attack": 40,
             "defense": 90,
             "special_attack": 30,
@@ -7118,7 +7032,7 @@
             "Frappe Psy"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 70,
             "defense": 130,
             "special_attack": 60,
@@ -7135,11 +7049,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/357.png",
         "attacks": [
             "Coupe-Vent",
-           
             "Coupe"
         ],
         "stats": {
-            "hp": 99,
+            "hp": 149,
             "attack": 68,
             "defense": 83,
             "special_attack": 72,
@@ -7154,12 +7067,10 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/358.png",
         "attacks": [
-      
             "Charge"
-       
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 50,
             "defense": 80,
             "special_attack": 95,
@@ -7177,10 +7088,9 @@
             "Griffe",
             "Coupe-Vent",
             "Morsure"
-      
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 130,
             "defense": 60,
             "special_attack": 75,
@@ -7198,7 +7108,7 @@
             "Frappe Psy"
         ],
         "stats": {
-            "hp": 95,
+            "hp": 145,
             "attack": 23,
             "defense": 48,
             "special_attack": 23,
@@ -7218,7 +7128,7 @@
             "Belier"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 50,
             "defense": 50,
             "special_attack": 50,
@@ -7236,7 +7146,7 @@
             "Laser Glace"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 80,
             "defense": 80,
             "special_attack": 80,
@@ -7256,7 +7166,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 40,
             "defense": 50,
             "special_attack": 55,
@@ -7276,7 +7186,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 60,
             "defense": 70,
             "special_attack": 75,
@@ -7292,12 +7202,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/365.png",
         "attacks": [
-      
             "Laser Glace",
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 110,
+            "hp": 160,
             "attack": 80,
             "defense": 90,
             "special_attack": 95,
@@ -7316,7 +7225,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 35,
+            "hp": 85,
             "attack": 64,
             "defense": 85,
             "special_attack": 74,
@@ -7335,7 +7244,7 @@
             "Plaquage"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 104,
             "defense": 105,
             "special_attack": 94,
@@ -7354,7 +7263,7 @@
             "Plaquage"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 84,
             "defense": 105,
             "special_attack": 114,
@@ -7375,7 +7284,7 @@
             "Jet de Pierre"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 90,
             "defense": 130,
             "special_attack": 45,
@@ -7394,7 +7303,7 @@
             "Pistolet a O"
         ],
         "stats": {
-            "hp": 43,
+            "hp": 93,
             "attack": 30,
             "defense": 55,
             "special_attack": 40,
@@ -7414,7 +7323,7 @@
             "Morsure"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 75,
             "defense": 60,
             "special_attack": 40,
@@ -7434,7 +7343,7 @@
             "Morsure"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 95,
             "defense": 100,
             "special_attack": 60,
@@ -7456,7 +7365,7 @@
             "Lame de Roc"
         ],
         "stats": {
-            "hp": 95,
+            "hp": 145,
             "attack": 135,
             "defense": 80,
             "special_attack": 110,
@@ -7477,7 +7386,7 @@
             "Belier"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 55,
             "defense": 80,
             "special_attack": 35,
@@ -7498,7 +7407,7 @@
             "Coupe"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 75,
             "defense": 100,
             "special_attack": 55,
@@ -7519,7 +7428,7 @@
             "Frappe Psy"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 135,
             "defense": 130,
             "special_attack": 95,
@@ -7539,7 +7448,7 @@
             "Jet de Pierre"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 100,
             "defense": 200,
             "special_attack": 50,
@@ -7559,7 +7468,7 @@
             "Laser Glace"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 50,
             "defense": 100,
             "special_attack": 100,
@@ -7579,7 +7488,7 @@
             "Poing Eclair"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 75,
             "defense": 150,
             "special_attack": 75,
@@ -7596,11 +7505,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/380.png",
         "attacks": [
             "Frappe Psy",
-            
             "Dracochoc"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 80,
             "defense": 90,
             "special_attack": 110,
@@ -7617,11 +7525,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/381.png",
         "attacks": [
             "Frappe Psy",
-            
             "Dracochoc"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 90,
             "defense": 80,
             "special_attack": 130,
@@ -7642,7 +7549,7 @@
             "Tonnerre"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 100,
             "defense": 90,
             "special_attack": 150,
@@ -7663,7 +7570,7 @@
             "Lame de Roc"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 150,
             "defense": 140,
             "special_attack": 100,
@@ -7682,11 +7589,10 @@
             "Vent Glace",
             "Vent Violent",
             "Seisme",
-            
             "Dracochoc"
         ],
         "stats": {
-            "hp": 105,
+            "hp": 155,
             "attack": 150,
             "defense": 90,
             "special_attack": 150,
@@ -7707,7 +7613,7 @@
             "Poing Glace"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 100,
             "defense": 100,
             "special_attack": 100,
@@ -7728,7 +7634,7 @@
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 150,
             "defense": 50,
             "special_attack": 150,
@@ -7736,8 +7642,6 @@
             "speed": 150
         }
     },
-
-
     {
         "name": "Tortipouss_shiny",
         "type": [
@@ -7749,7 +7653,7 @@
             "Fouet Lianes"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 68,
             "defense": 64,
             "special_attack": 45,
@@ -7768,7 +7672,7 @@
             "Fouet Lianes"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 89,
             "defense": 85,
             "special_attack": 55,
@@ -7789,7 +7693,7 @@
             "Seisme"
         ],
         "stats": {
-            "hp": 95,
+            "hp": 145,
             "attack": 109,
             "defense": 105,
             "special_attack": 75,
@@ -7808,7 +7712,7 @@
             "Griffe"
         ],
         "stats": {
-            "hp": 44,
+            "hp": 94,
             "attack": 58,
             "defense": 44,
             "special_attack": 58,
@@ -7828,7 +7732,7 @@
             "Griffe"
         ],
         "stats": {
-            "hp": 76,
+            "hp": 126,
             "attack": 104,
             "defense": 71,
             "special_attack": 104,
@@ -7847,7 +7751,7 @@
             "Coupe"
         ],
         "stats": {
-            "hp": 53,
+            "hp": 103,
             "attack": 51,
             "defense": 53,
             "special_attack": 61,
@@ -7866,7 +7770,7 @@
             "Coupe"
         ],
         "stats": {
-            "hp": 64,
+            "hp": 114,
             "attack": 66,
             "defense": 68,
             "special_attack": 81,
@@ -7888,7 +7792,7 @@
             "Coupe"
         ],
         "stats": {
-            "hp": 84,
+            "hp": 134,
             "attack": 86,
             "defense": 88,
             "special_attack": 111,
@@ -7906,10 +7810,9 @@
         "attacks": [
             "Coupe",
             "Cru-Ailes"
-            
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 55,
             "defense": 30,
             "special_attack": 30,
@@ -7927,10 +7830,9 @@
         "attacks": [
             "Coupe",
             "Cru-Ailes"
-            
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 75,
             "defense": 50,
             "special_attack": 40,
@@ -7948,11 +7850,10 @@
         "attacks": [
             "Coupe",
             "Cru-Ailes",
-            
             "Close Combat"
         ],
         "stats": {
-            "hp": 85,
+            "hp": 135,
             "attack": 120,
             "defense": 70,
             "special_attack": 50,
@@ -7970,7 +7871,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 59,
+            "hp": 109,
             "attack": 45,
             "defense": 40,
             "special_attack": 35,
@@ -7990,7 +7891,7 @@
             "Surf"
         ],
         "stats": {
-            "hp": 79,
+            "hp": 129,
             "attack": 85,
             "defense": 60,
             "special_attack": 55,
@@ -8009,7 +7910,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 37,
+            "hp": 87,
             "attack": 25,
             "defense": 41,
             "special_attack": 25,
@@ -8024,12 +7925,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/402.png",
         "attacks": [
-           
             "Piqure",
             "Coupe"
         ],
         "stats": {
-            "hp": 77,
+            "hp": 127,
             "attack": 85,
             "defense": 51,
             "special_attack": 55,
@@ -8044,12 +7944,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/403.png",
         "attacks": [
-           
             "Charge",
             "Eclair"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 65,
             "defense": 34,
             "special_attack": 40,
@@ -8068,7 +7967,7 @@
             "Eclair"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 85,
             "defense": 49,
             "special_attack": 60,
@@ -8089,7 +7988,7 @@
             "Tonnerre"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 120,
             "defense": 79,
             "special_attack": 95,
@@ -8108,7 +8007,7 @@
             "Fouet Lianes"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 30,
             "defense": 35,
             "special_attack": 50,
@@ -8129,7 +8028,7 @@
             "Eclat Magique"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 70,
             "defense": 65,
             "special_attack": 125,
@@ -8149,7 +8048,7 @@
             "Coup d'Boule"
         ],
         "stats": {
-            "hp": 67,
+            "hp": 117,
             "attack": 125,
             "defense": 40,
             "special_attack": 30,
@@ -8169,7 +8068,7 @@
             "Coup d'Boule"
         ],
         "stats": {
-            "hp": 97,
+            "hp": 147,
             "attack": 165,
             "defense": 60,
             "special_attack": 65,
@@ -8190,7 +8089,7 @@
             "Coup d'Boule"
         ],
         "stats": {
-            "hp": 30,
+            "hp": 80,
             "attack": 42,
             "defense": 118,
             "special_attack": 42,
@@ -8211,7 +8110,7 @@
             "Coup d'Boule"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 52,
             "defense": 168,
             "special_attack": 47,
@@ -8230,7 +8129,7 @@
             "Piqure"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 29,
             "defense": 45,
             "special_attack": 29,
@@ -8250,7 +8149,7 @@
             "Piqure"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 59,
             "defense": 85,
             "special_attack": 79,
@@ -8271,7 +8170,7 @@
             "Rafale Psy"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 94,
             "defense": 50,
             "special_attack": 94,
@@ -8292,7 +8191,7 @@
             "Meteores"
         ],
         "stats": {
-            "hp": 30,
+            "hp": 80,
             "attack": 30,
             "defense": 42,
             "special_attack": 30,
@@ -8313,7 +8212,7 @@
             "Meteores"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 80,
             "defense": 102,
             "special_attack": 80,
@@ -8330,10 +8229,9 @@
         "attacks": [
             "Eclair",
             "Charge"
-            
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 45,
             "defense": 70,
             "special_attack": 45,
@@ -8352,7 +8250,7 @@
             "Surf"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 65,
             "defense": 35,
             "special_attack": 60,
@@ -8371,7 +8269,7 @@
             "Surf"
         ],
         "stats": {
-            "hp": 85,
+            "hp": 135,
             "attack": 105,
             "defense": 55,
             "special_attack": 85,
@@ -8390,7 +8288,7 @@
             "Fouet Lianes"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 35,
             "defense": 45,
             "special_attack": 62,
@@ -8409,7 +8307,7 @@
             "Fouet Lianes"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 60,
             "defense": 70,
             "special_attack": 87,
@@ -8428,7 +8326,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 76,
+            "hp": 126,
             "attack": 48,
             "defense": 48,
             "special_attack": 57,
@@ -8449,7 +8347,7 @@
             "Seisme"
         ],
         "stats": {
-            "hp": 111,
+            "hp": 161,
             "attack": 83,
             "defense": 68,
             "special_attack": 92,
@@ -8470,7 +8368,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 100,
             "defense": 66,
             "special_attack": 60,
@@ -8490,7 +8388,7 @@
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 50,
             "defense": 34,
             "special_attack": 60,
@@ -8510,7 +8408,7 @@
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 150,
+            "hp": 200,
             "attack": 80,
             "defense": 44,
             "special_attack": 90,
@@ -8530,7 +8428,7 @@
             "Poing Feu"
         ],
         "stats": {
-            "hp": 55,
+            "hp": 105,
             "attack": 66,
             "defense": 44,
             "special_attack": 44,
@@ -8550,7 +8448,7 @@
             "Poing Feu"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 76,
             "defense": 84,
             "special_attack": 54,
@@ -8566,11 +8464,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/429.png",
         "attacks": [
             "Balle Ombre",
-            
             "Rafale Psy"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 60,
             "defense": 60,
             "special_attack": 105,
@@ -8591,7 +8488,7 @@
             "Tranche-Nuit"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 125,
             "defense": 52,
             "special_attack": 105,
@@ -8610,7 +8507,7 @@
             "Coupe"
         ],
         "stats": {
-            "hp": 49,
+            "hp": 99,
             "attack": 55,
             "defense": 42,
             "special_attack": 42,
@@ -8629,7 +8526,7 @@
             "Coupe"
         ],
         "stats": {
-            "hp": 71,
+            "hp": 121,
             "attack": 82,
             "defense": 64,
             "special_attack": 64,
@@ -8644,12 +8541,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/433.png",
         "attacks": [
-          
             "Charge",
             "Rafale Psy"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 30,
             "defense": 50,
             "special_attack": 65,
@@ -8670,7 +8566,7 @@
             "Morsure"
         ],
         "stats": {
-            "hp": 63,
+            "hp": 113,
             "attack": 63,
             "defense": 47,
             "special_attack": 41,
@@ -8691,7 +8587,7 @@
             "Morsure"
         ],
         "stats": {
-            "hp": 103,
+            "hp": 153,
             "attack": 93,
             "defense": 67,
             "special_attack": 71,
@@ -8711,7 +8607,7 @@
             "Rafale Psy"
         ],
         "stats": {
-            "hp": 57,
+            "hp": 107,
             "attack": 24,
             "defense": 86,
             "special_attack": 24,
@@ -8731,7 +8627,7 @@
             "Rafale Psy"
         ],
         "stats": {
-            "hp": 67,
+            "hp": 117,
             "attack": 89,
             "defense": 116,
             "special_attack": 79,
@@ -8746,12 +8642,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/438.png",
         "attacks": [
-         
             "Coup d’Boule",
             "Charge"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 80,
             "defense": 95,
             "special_attack": 10,
@@ -8770,11 +8665,9 @@
             "Écras’Face",
             "Rafale Psy",
             "Eclat Magique"
-
-           
         ],
         "stats": {
-            "hp": 20,
+            "hp": 70,
             "attack": 25,
             "defense": 45,
             "special_attack": 70,
@@ -8790,11 +8683,10 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/440.png",
         "attacks": [
             "Écras’Face",
-          
             "Charge"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 5,
             "defense": 5,
             "special_attack": 15,
@@ -8814,7 +8706,7 @@
             "Cru-Ailes"
         ],
         "stats": {
-            "hp": 76,
+            "hp": 126,
             "attack": 65,
             "defense": 45,
             "special_attack": 92,
@@ -8835,7 +8727,7 @@
             "Rafale Psy"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 92,
             "defense": 108,
             "special_attack": 92,
@@ -8855,7 +8747,7 @@
             "Dracochoc"
         ],
         "stats": {
-            "hp": 58,
+            "hp": 108,
             "attack": 70,
             "defense": 45,
             "special_attack": 40,
@@ -8875,7 +8767,7 @@
             "Dracochoc"
         ],
         "stats": {
-            "hp": 68,
+            "hp": 118,
             "attack": 90,
             "defense": 65,
             "special_attack": 50,
@@ -8897,7 +8789,7 @@
             "Seisme"
         ],
         "stats": {
-            "hp": 108,
+            "hp": 158,
             "attack": 130,
             "defense": 95,
             "special_attack": 80,
@@ -8915,7 +8807,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 135,
+            "hp": 185,
             "attack": 85,
             "defense": 40,
             "special_attack": 40,
@@ -8935,7 +8827,7 @@
             "Griffe Acier"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 70,
             "defense": 40,
             "special_attack": 35,
@@ -8956,7 +8848,7 @@
             "Griffe Acier"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 110,
             "defense": 70,
             "special_attack": 115,
@@ -8971,12 +8863,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/449.png",
         "attacks": [
-            
             "Seisme",
             "Coup d’Boule"
         ],
         "stats": {
-            "hp": 68,
+            "hp": 118,
             "attack": 72,
             "defense": 78,
             "special_attack": 38,
@@ -8995,7 +8886,7 @@
             "Coup d’Boule"
         ],
         "stats": {
-            "hp": 108,
+            "hp": 158,
             "attack": 112,
             "defense": 118,
             "special_attack": 68,
@@ -9011,13 +8902,12 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/451.png",
         "attacks": [
-            
             "Dard-Venin",
             "Pique",
             "Bombe-Beurk"
         ],
         "stats": {
-            "hp": 40,
+            "hp": 90,
             "attack": 50,
             "defense": 90,
             "special_attack": 30,
@@ -9038,7 +8928,7 @@
             "Bombe-Beurk"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 90,
             "defense": 110,
             "special_attack": 60,
@@ -9059,7 +8949,7 @@
             "Bombe-Beurk"
         ],
         "stats": {
-            "hp": 48,
+            "hp": 98,
             "attack": 61,
             "defense": 40,
             "special_attack": 61,
@@ -9080,7 +8970,7 @@
             "Bombe-Beurk"
         ],
         "stats": {
-            "hp": 83,
+            "hp": 133,
             "attack": 106,
             "defense": 65,
             "special_attack": 86,
@@ -9100,7 +8990,7 @@
             "Fouet Lianes"
         ],
         "stats": {
-            "hp": 74,
+            "hp": 124,
             "attack": 100,
             "defense": 72,
             "special_attack": 90,
@@ -9117,10 +9007,9 @@
         "attacks": [
             "Pistolet à O",
             "Charge"
-            
         ],
         "stats": {
-            "hp": 49,
+            "hp": 99,
             "attack": 49,
             "defense": 56,
             "special_attack": 49,
@@ -9139,7 +9028,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 69,
+            "hp": 119,
             "attack": 69,
             "defense": 76,
             "special_attack": 69,
@@ -9160,7 +9049,7 @@
             "Coup d’Boule"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 20,
             "defense": 50,
             "special_attack": 60,
@@ -9180,7 +9069,7 @@
             "Vent Glace"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 62,
             "defense": 50,
             "special_attack": 62,
@@ -9200,7 +9089,7 @@
             "Vent Glace"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 92,
             "defense": 75,
             "special_attack": 92,
@@ -9222,7 +9111,7 @@
             "Griffe Acier"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 120,
             "defense": 65,
             "special_attack": 45,
@@ -9238,12 +9127,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/462.png",
         "attacks": [
-            
             "Tonnerre",
             "Luminocanon"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 70,
             "defense": 115,
             "special_attack": 130,
@@ -9261,7 +9149,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 110,
+            "hp": 160,
             "attack": 85,
             "defense": 95,
             "special_attack": 80,
@@ -9281,7 +9169,7 @@
             "Jet de Pierre"
         ],
         "stats": {
-            "hp": 115,
+            "hp": 165,
             "attack": 140,
             "defense": 130,
             "special_attack": 55,
@@ -9300,7 +9188,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 100,
             "defense": 125,
             "special_attack": 110,
@@ -9320,7 +9208,7 @@
             "Giga Impact"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 123,
             "defense": 67,
             "special_attack": 95,
@@ -9340,7 +9228,7 @@
             "Close Combat"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 95,
             "defense": 67,
             "special_attack": 125,
@@ -9357,12 +9245,11 @@
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/468.png",
         "attacks": [
             "Écras’Face",
-    
             "Cru-Ailes",
             "Pouvoir Lunaire"
         ],
         "stats": {
-            "hp": 85,
+            "hp": 135,
             "attack": 50,
             "defense": 95,
             "special_attack": 120,
@@ -9378,12 +9265,11 @@
         ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/469.png",
         "attacks": [
-            
             "Bourdon",
             "Cru-Ailes"
         ],
         "stats": {
-            "hp": 86,
+            "hp": 136,
             "attack": 76,
             "defense": 86,
             "special_attack": 116,
@@ -9402,7 +9288,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 110,
             "defense": 130,
             "special_attack": 60,
@@ -9422,7 +9308,7 @@
             "Morsure"
         ],
         "stats": {
-            "hp": 65,
+            "hp": 115,
             "attack": 60,
             "defense": 110,
             "special_attack": 130,
@@ -9444,7 +9330,7 @@
             "Cru-Ailes"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 95,
             "defense": 125,
             "special_attack": 45,
@@ -9465,7 +9351,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 110,
+            "hp": 160,
             "attack": 130,
             "defense": 80,
             "special_attack": 70,
@@ -9483,7 +9369,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 85,
+            "hp": 135,
             "attack": 80,
             "defense": 70,
             "special_attack": 135,
@@ -9504,7 +9390,7 @@
             "Poing Glace"
         ],
         "stats": {
-            "hp": 68,
+            "hp": 118,
             "attack": 125,
             "defense": 65,
             "special_attack": 65,
@@ -9525,7 +9411,7 @@
             "Luminocanon"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 55,
             "defense": 145,
             "special_attack": 75,
@@ -9546,7 +9432,7 @@
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 100,
             "defense": 135,
             "special_attack": 65,
@@ -9567,7 +9453,7 @@
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 80,
             "defense": 70,
             "special_attack": 80,
@@ -9588,7 +9474,7 @@
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 50,
+            "hp": 100,
             "attack": 50,
             "defense": 77,
             "special_attack": 95,
@@ -9607,7 +9493,7 @@
             "Psyko"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 75,
             "defense": 130,
             "special_attack": 75,
@@ -9626,7 +9512,7 @@
             "Psyko"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 105,
             "defense": 105,
             "special_attack": 105,
@@ -9645,7 +9531,7 @@
             "Psyko"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 125,
             "defense": 70,
             "special_attack": 125,
@@ -9667,7 +9553,7 @@
             "Luminocanon"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 120,
             "defense": 120,
             "special_attack": 150,
@@ -9689,7 +9575,7 @@
             "Aurasphere"
         ],
         "stats": {
-            "hp": 90,
+            "hp": 140,
             "attack": 120,
             "defense": 100,
             "special_attack": 150,
@@ -9711,7 +9597,7 @@
             "Griffe Acier"
         ],
         "stats": {
-            "hp": 91,
+            "hp": 141,
             "attack": 90,
             "defense": 106,
             "special_attack": 130,
@@ -9732,7 +9618,7 @@
             "Vent Glace"
         ],
         "stats": {
-            "hp": 110,
+            "hp": 160,
             "attack": 160,
             "defense": 110,
             "special_attack": 80,
@@ -9754,7 +9640,7 @@
             "Aurasphere"
         ],
         "stats": {
-            "hp": 150,
+            "hp": 200,
             "attack": 100,
             "defense": 120,
             "special_attack": 100,
@@ -9775,7 +9661,7 @@
             "Tonnerre"
         ],
         "stats": {
-            "hp": 120,
+            "hp": 170,
             "attack": 70,
             "defense": 110,
             "special_attack": 75,
@@ -9795,7 +9681,7 @@
             "Eclat Magique"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 80,
             "defense": 80,
             "special_attack": 80,
@@ -9815,7 +9701,7 @@
             "Eclat Magique"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 100,
             "defense": 100,
             "special_attack": 100,
@@ -9836,7 +9722,7 @@
             "Psyko"
         ],
         "stats": {
-            "hp": 70,
+            "hp": 120,
             "attack": 90,
             "defense": 90,
             "special_attack": 135,
@@ -9856,7 +9742,7 @@
             "Eclat Magique"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 100,
             "defense": 100,
             "special_attack": 100,
@@ -9877,7 +9763,7 @@
             "Cannicule"
         ],
         "stats": {
-            "hp": 120,
+            "hp": 170,
             "attack": 120,
             "defense": 120,
             "special_attack": 120,
@@ -9886,7 +9772,3 @@
         }
     }
 ]
-    
-    
-    
-    

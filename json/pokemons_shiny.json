@@ -1,11 +1,16 @@
 [
     {
         "name": "Bulbizarre_shiny",
-        "type": ["plante"],
+        "type": [
+            "plante"
+        ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/1.png",
-        "attacks": ["Fouet Lianes", "Charge"],
+        "attacks": [
+            "Fouet Lianes",
+            "Charge"
+        ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 49,
             "special_attack": 65,
             "speed": 45,
@@ -21,11 +26,16 @@
     },
     {
         "name": "Herbizarre_shiny",
-        "type": ["plante"],
+        "type": [
+            "plante"
+        ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/2.png",
-        "attacks": ["Fouet Lianes", "Charge"],
+        "attacks": [
+            "Fouet Lianes",
+            "Charge"
+        ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 62,
             "special_attack": 80,
             "speed": 60,
@@ -41,11 +51,17 @@
     },
     {
         "name": "Florizarre_shiny",
-        "type": ["plante"],
+        "type": [
+            "plante"
+        ],
         "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/3.png",
-        "attacks": ["Fouet Lianes", "Charge", "Canon Graine"],
+        "attacks": [
+            "Fouet Lianes",
+            "Charge",
+            "Canon Graine"
+        ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 82,
             "special_attack": 100,
             "speed": 80,

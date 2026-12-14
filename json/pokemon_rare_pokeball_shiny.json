@@ -12,7 +12,7 @@
             "Seisme"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 105,
             "special_attack": 65,
             "speed": 130,
@@ -38,7 +38,7 @@
             "Giga Impact"
         ],
         "stats": {
-            "hp": 160,
+            "hp": 210,
             "attack": 110,
             "special_attack": 65,
             "speed": 30,
@@ -65,7 +65,7 @@
             "Vent Violent"
         ],
         "stats": {
-            "hp": 91,
+            "hp": 141,
             "attack": 134,
             "special_attack": 100,
             "speed": 80,
@@ -93,7 +93,7 @@
             "Lame de Roc"
         ],
         "stats": {
-            "hp": 100,
+            "hp": 150,
             "attack": 134,
             "defense": 110,
             "special_attack": 95,
@@ -120,7 +120,7 @@
             "Frappe Psy"
         ],
         "stats": {
-            "hp": 80,
+            "hp": 130,
             "attack": 135,
             "defense": 130,
             "special_attack": 95,
@@ -148,7 +148,7 @@
             "Lame de Roc"
         ],
         "stats": {
-            "hp": 95,
+            "hp": 145,
             "attack": 135,
             "defense": 80,
             "special_attack": 110,
@@ -175,7 +175,7 @@
             "Balle Ombre"
         ],
         "stats": {
-            "hp": 45,
+            "hp": 95,
             "attack": 100,
             "defense": 135,
             "special_attack": 65,
@@ -202,7 +202,7 @@
             "Poing Glace"
         ],
         "stats": {
-            "hp": 68,
+            "hp": 118,
             "attack": 125,
             "defense": 65,
             "special_attack": 65,
@@ -229,7 +229,7 @@
             "Luminocanon"
         ],
         "stats": {
-            "hp": 60,
+            "hp": 110,
             "attack": 55,
             "defense": 145,
             "special_attack": 75,
@@ -256,7 +256,7 @@
             "Charge"
         ],
         "stats": {
-            "hp": 110,
+            "hp": 160,
             "attack": 130,
             "defense": 80,
             "special_attack": 70,
@@ -282,7 +282,7 @@
             "Giga Impact"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 123,
             "defense": 67,
             "special_attack": 95,
@@ -308,7 +308,7 @@
             "Close Combat"
         ],
         "stats": {
-            "hp": 75,
+            "hp": 125,
             "attack": 95,
             "defense": 67,
             "special_attack": 125,
@@ -336,7 +336,7 @@
             "Seisme"
         ],
         "stats": {
-            "hp": 108,
+            "hp": 158,
             "attack": 130,
             "defense": 95,
             "special_attack": 80,
@@ -362,7 +362,7 @@
             "Bourdon"
         ],
         "stats": {
-            "hp": 85,
+            "hp": 135,
             "attack": 60,
             "defense": 65,
             "special_attack": 135,
@@ -388,7 +388,7 @@
             "Dracochoc"
         ],
         "stats": {
-            "hp": 92,
+            "hp": 142,
             "attack": 105,
             "defense": 90,
             "special_attack": 125,
