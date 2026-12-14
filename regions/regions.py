@@ -27,8 +27,7 @@ AVAILABLE_REGIONS = [
     "Johto",
     "Hoenn",
     "Sinnoh",
-    "Unys",
-    "Rocket"
+    "Unys"
 ]
 
 
