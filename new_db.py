@@ -1,5 +1,6 @@
 import os
 import json
+import glob
 import discord
 import psycopg2
 from psycopg2 import sql
@@ -386,6 +387,34 @@ def evolve_pokemon(user_id, pokemon):
 # SETUP DISCORD
 # ──────────────────────────────────────────────
 
+def reparer_xp_evo_manquants():
+    """
+    Recopie xp_evo et evo depuis les fiches json pour les captures qui ont xp_evo = 0
+    alors que la fiche a une évolution. Ne touche ni current_xp ni xp_evo = -1.
+    Retourne le nombre de lignes corrigées.
+    """
+    pool = {}
+    for fichier in glob.glob(os.path.join(json_dir, "pokemon_gen*.json")):
+        with open(fichier, encoding="utf-8") as f:
+            for p in json.load(f):
+                if p.get("xp_evo", 0) > 0:
+                    pool.setdefault(p["name"], p)
+
+    cur.execute("SELECT DISTINCT user_id, name FROM new_captures WHERE xp_evo = 0 OR xp_evo IS NULL")
+    corriges = 0
+    for user_id, name in cur.fetchall():
+        ref = pool.get(name.removeprefix("✨"))
+        if not ref:
+            continue
+        cur.execute("""
+            UPDATE new_captures SET xp_evo = %s, evo = %s
+            WHERE user_id = %s AND name = %s AND (xp_evo = 0 OR xp_evo IS NULL)
+        """, (ref["xp_evo"], Json(ref.get("evo", {"name": "pas evo", "file": "pas evo"})), user_id, name))
+        corriges += cur.rowcount
+    conn.commit()
+    return corriges
+
+
 def setupxp(bot):
 
 
@@ -599,6 +628,13 @@ def setupxp(bot):
         )
 
     is_croco()    
+    @bot.command(name="reparer_xp")
+    @is_croco()
+    async def reparer_xp(ctx):
+        """!reparer_xp — (Croco) Ajoute la barre d'XP aux Pokémon qui n'en ont pas."""
+        corriges = reparer_xp_evo_manquants()
+        await ctx.send(f"✅ Barre d'XP ajoutée à **{corriges}** Pokémon.")
+
     @bot.command(name="setxpevo")
     @commands.has_permissions(administrator=True)
     async def setxpevo(ctx, member: discord.Member, pokemon_name: str, xp_evo: int):

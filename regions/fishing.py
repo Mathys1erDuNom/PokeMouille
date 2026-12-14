@@ -107,6 +107,9 @@ def save_fish_capture(user_id: str, pokemon: dict, is_shiny: bool):
         "image":   pokemon.get("image", ""),
         "type":    pokemon.get("type", []),
         "attacks": pokemon.get("attacks", []),
+        "current_xp": pokemon.get("current_xp", 0),
+        "xp_evo":     pokemon.get("xp_evo", 0),
+        "evo":        pokemon.get("evo"),
     }
     save_new_capture(user_id, display_name, ivs, final_stats, pokemon_data)
     return ivs, final_stats
