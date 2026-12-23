@@ -1542,7 +1542,12 @@ async def auto_event_loop():
 
             members_humans = [m for m in voice_channel.members if not m.bot]
             if members_humans:
-                await tick_chenil_xp(members_humans, chenil_xp_counters)
+                try:
+                    await tick_chenil_xp(members_humans, chenil_xp_counters)
+                except Exception:
+                    # shortcut: une erreur du chenil ne doit pas arrêter toute la boucle d'événements
+                    import traceback
+                    traceback.print_exc()
             else:
                 chenil_xp_counters.clear()
 

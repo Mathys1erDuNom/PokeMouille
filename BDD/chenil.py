@@ -231,8 +231,8 @@ async def tick_chenil_xp(
             ready = add_egg_xp(str(uid), xp_amount_eggs)
 
             # Relit les valeurs fraîches depuis le module BDD
-            egg_info = get_egg_info(str(uid))
-            current_xp, xp_evo = egg_info if egg_info else (0, 400)
+            fresh = get_chenil_pokemon(str(uid))
+            current_xp, xp_evo = (fresh["egg_xp"], fresh["egg_xp_evo"]) if fresh else (0, 400)
 
             await channel.send(
                 f"🥚 **+{xp_amount_eggs} XP** pour l'œuf de <@{uid}> ! "
