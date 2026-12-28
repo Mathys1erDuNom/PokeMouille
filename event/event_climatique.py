@@ -15,6 +15,8 @@ from utils import TEXT_CHANNEL_ID
 DAY_TYPES = {"normal", "plante", "insecte", "vol"}
 NIGHT_TYPES = {"tenebres", "spectre", "poison"}
 
+CHANCE_EVENT = 0.90  # chaque heure de 6h à 22h pendant la semaine climat, chance qu'un event se lance
+
 CLIMATIC_EVENTS = {
     "pluie": {"types": {"eau", "electrique"}, "emoji": "🌧️"},
     "eruption": {"types": {"feu", "roche", "sol"}, "emoji": "🌋"},
@@ -89,20 +91,25 @@ async def _climate_loop(bot, timezone: pytz.timezone):
             hour_key = now.replace(minute=0, second=0, microsecond=0)
             if 6 <= hour <= 22 and hour_key != last_change:
                 last_change = hour_key
-                # Pas le même event que l'heure précédente, si possible
-                choices = [k for k in CLIMATIC_EVENTS if k != bot.climate_state.get("active_event")]
-                event_key = random.choice(choices)
-                event_info = CLIMATIC_EVENTS[event_key]
-                bot.climate_state["active_event"] = event_key
-                bot.climate_state["event_ends_at"] = now + timedelta(hours=1)
-                print(f"[CLIMAT] Activated event {event_key} ({event_info['emoji']}) until {bot.climate_state['event_ends_at']}")
-                # Annonce dans le salon texte ; une erreur d'envoi ne doit pas arrêter la boucle
-                types_txt = ", ".join(sorted(t.capitalize() for t in event_info["types"]))
-                try:
-                    channel = bot.get_channel(TEXT_CHANNEL_ID)
-                    await channel.send(f"{event_info['emoji']} **Événement climatique : {event_key.replace('_', ' ').capitalize()}** pendant 1 h. Pokémon de type : {types_txt}.")
-                except Exception as e:
-                    print(f"[CLIMAT] Annonce impossible : {e}")
+                if random.random() < CHANCE_EVENT:
+                    # Pas le même event que l'heure précédente, si possible
+                    choices = [k for k in CLIMATIC_EVENTS if k != bot.climate_state.get("active_event")]
+                    event_key = random.choice(choices)
+                    event_info = CLIMATIC_EVENTS[event_key]
+                    bot.climate_state["active_event"] = event_key
+                    bot.climate_state["event_ends_at"] = now + timedelta(hours=1)
+                    print(f"[CLIMAT] Activated event {event_key} ({event_info['emoji']}) until {bot.climate_state['event_ends_at']}")
+                    # Annonce dans le salon texte ; une erreur d'envoi ne doit pas arrêter la boucle
+                    types_txt = ", ".join(sorted(t.capitalize() for t in event_info["types"]))
+                    try:
+                        channel = bot.get_channel(TEXT_CHANNEL_ID)
+                        await channel.send(f"{event_info['emoji']} **Événement climatique : {event_key.replace('_', ' ').capitalize()}** pendant 1 h. Pokémon de type : {types_txt}.")
+                    except Exception as e:
+                        print(f"[CLIMAT] Annonce impossible : {e}")
+                else:
+                    # Pas d'event cette heure-ci : on retire celui de l'heure précédente
+                    bot.climate_state["active_event"] = None
+                    bot.climate_state["event_ends_at"] = None
 
             # If there is an active event, and it expired, clear it
             if bot.climate_state.get("active_event") and bot.climate_state.get("event_ends_at"):
@@ -184,21 +191,8 @@ def setup_event_climatique(bot, base_pools: Optional[Tuple[List[dict], List[dict
 
     bot.get_current_pokemon_pools = get_current_pokemon_pools
 
-    # Start background task if not already running.
-    # We must not access `bot.loop` in synchronous context (discord.py restriction).
-    # Instead, register an `on_ready` listener that will create the asyncio task when the bot is ready.
-
-    async def _start_task_on_ready(*_args, **_kwargs):
-        if not hasattr(bot, "_climate_task") or bot._climate_task is None or getattr(bot._climate_task, "done", lambda: False)():
-            bot._climate_task = asyncio.create_task(_climate_loop(bot, tz))
-            print("[CLIMAT] climate task started and attached to bot (on_ready)")
-
-    # Register the listener (safe to call multiple times, discord will ignore duplicates)
-    try:
-        bot.add_listener(_start_task_on_ready, "on_ready")
-    except Exception:
-        # If add_listener fails for any reason, we ignore but still attempt to start below when possible
-        pass
+    # Pas de démarrage automatique au lancement du bot : la tâche est lancée par le planner (semaine climat)
+    # ou par !climat_on / !climat_force.
 
     # If the bot is already ready and we're inside the event loop (e.g. called from a command), start immediately
     if getattr(bot, "is_ready", lambda: False)():
@@ -207,7 +201,7 @@ def setup_event_climatique(bot, base_pools: Optional[Tuple[List[dict], List[dict
                 bot._climate_task = asyncio.create_task(_climate_loop(bot, tz))
                 print("[CLIMAT] climate task started immediately (bot already ready)")
         except RuntimeError:
-            # No running loop in this synchronous context — the on_ready listener will start the task later.
+            # Pas de boucle d'événements dans ce contexte synchrone : rien à démarrer ici.
             pass
 
     return bot
