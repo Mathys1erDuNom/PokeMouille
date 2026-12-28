@@ -12,11 +12,10 @@ from event.forme_regionale import activate_forme_regionale, deactivate_forme_reg
 from utils import is_croco
 
 TIMEZONE = pytz.timezone("Europe/Paris")
-CYCLE = timedelta(days=14) # 14 days    # un tirage toutes les 2 semaines
+HOURLY_CHANCE = 0.9  # chaque heure, 70 % de chance qu'un event se lance (même si un est déjà actif)
 WEEK = timedelta(days=7)  #7 days     # durée climat / raid / formes régionales
 RAID_HOUR = 20
 TICK_SECONDS = 30
-START_WITH_EVENT = False       # False : aucun event au démarrage, premier tirage dans 14 jours
 WEEKLY_POOL = ["climat", "raid", "rocket", "forme_regionale"]
 
 # État en mémoire, copie de la table planner_state : rechargé au démarrage, sauvegardé à chaque changement.
@@ -124,7 +123,7 @@ async def _draw(bot, channel):
 
 
 async def planner_loop(bot, channel_id):
-    """Gère le tirage toutes les 2 semaines, la fin des semaines, le climat et le raid de 20h."""
+    """Gère le tirage horaire (70 %), la fin des semaines, le climat et le raid de 20h."""
     if state["started"]:
         return
     state["started"] = True
@@ -137,10 +136,7 @@ async def planner_loop(bot, channel_id):
         print(f"[PLANNER] Salon introuvable (id={channel_id}), planning désactivé.")
         return
 
-    # Premier tirage : immédiat si START_WITH_EVENT, sinon après un cycle complet (garder celui de la base)
-    if state["next_draw"] is None:
-        state["next_draw"] = _now() if START_WITH_EVENT else _now() + CYCLE
-    _save()
+    last_roll = _now().replace(minute=0, second=0, microsecond=0)  # pas de jet pour l'heure en cours au démarrage
 
     while not bot.is_closed():
         now = _now()
@@ -149,9 +145,13 @@ async def planner_loop(bot, channel_id):
             name = _end_current(bot)
             await channel.send(f"🏁 Fin de la semaine **{name}**.")
 
-        if now >= state["next_draw"]:
-            state["next_draw"] = now + CYCLE
-            await _draw(bot, channel)
+        hour = now.replace(minute=0, second=0, microsecond=0)
+        if state["forced"] and now >= state["next_draw"]:
+            await _draw(bot, channel)  # tirage forcé par !prochainevent
+        elif hour != last_roll:
+            last_roll = hour
+            if random.random() < HOURLY_CHANCE:
+                await _draw(bot, channel)
 
         # Garde-fou : le climat ne tourne que pendant sa semaine
         if state["current"] != "climat" and _climate_running(bot):
@@ -221,6 +221,8 @@ def setup_planner(bot):
     async def statutevent(ctx):
         """Affiche l'event en cours et le prochain tirage."""
         current = state["current"] or ("rocket" if is_event_active("rocket") else "aucun")
-        nxt = state["forced"] or "tirage aléatoire"
-        when = state["next_draw"].strftime("%d/%m %H:%M") if state["next_draw"] else "non planifié"
-        await ctx.send(f"📅 En cours : **{current}**\n⏭️ Prochain : **{nxt}** (tirage prévu {when})")
+        if state["forced"]:
+            when = state["next_draw"].strftime("%d/%m %H:%M") if state["next_draw"] else "non planifié"
+            await ctx.send(f"📅 En cours : **{current}**\n⏭️ Prochain : **{state['forced']}** (tirage prévu {when})")
+        else:
+            await ctx.send(f"📅 En cours : **{current}**\n⏭️ Prochain : **tirage aléatoire** (chaque heure, {HOURLY_CHANCE:.0%} de chance)")

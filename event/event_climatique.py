@@ -15,8 +15,6 @@ from utils import TEXT_CHANNEL_ID
 DAY_TYPES = {"normal", "plante", "insecte", "vol"}
 NIGHT_TYPES = {"tenebres", "spectre", "poison"}
 
-CHANCE_EVENT = 0.70
-
 CLIMATIC_EVENTS = {
     "pluie": {"types": {"eau", "electrique"}, "emoji": "🌧️"},
     "eruption": {"types": {"feu", "roche", "sol"}, "emoji": "🌋"},
@@ -66,14 +64,14 @@ def filter_pools_by_types(pokemon_pool: List[dict], shiny_pool: List[dict], allo
     return filtered, filtered_shiny
 
 
-async def _climate_loop(bot, timezone: pytz.timezone, event_chance_per_h: float = CHANCE_EVENT):
-    """Background loop that updates bot.climate_state and occasionally activates events.
+async def _climate_loop(bot, timezone: pytz.timezone):
+    """Background loop that updates bot.climate_state and changes the climatic event.
 
     - Updates day/night state based on hour (Europe/Paris): day 06..19 (inclusive), night otherwise.
-    - Every hour (aligned to the hour), if daytime, there is a probabilistic chance to start a random event
-      that lasts 1 hour.
+    - Every hour from 06h to 22h, a new random event replaces the current one and lasts 1 hour.
     """
     print("[CLIMAT] climate loop started")
+    last_change = None  # heure du dernier changement d'event (None = changer tout de suite)
     try:
         while not bot.is_closed():
             now = datetime.now(timezone)
@@ -87,26 +85,24 @@ async def _climate_loop(bot, timezone: pytz.timezone, event_chance_per_h: float 
                 "event_ends_at": existing.get("event_ends_at"),
             }
 
-            # If daytime, consider starting an event at every hour boundary (e.g. 6:00,7:00,8:00...)
-            if is_day:
-                # compute minutes since midnight and check alignment to the hour
-                minutes_since_midnight = hour * 60 + now.minute
-                # If within the first minute of an hour, consider starting
-                if minutes_since_midnight % 60 == 0:
-                    # Only start a new random event if none currently active
-                    if not bot.climate_state.get("active_event") and random.random() < event_chance_per_h:
-                        event_key = random.choice(list(CLIMATIC_EVENTS.keys()))
-                        event_info = CLIMATIC_EVENTS[event_key]
-                        bot.climate_state["active_event"] = event_key
-                        bot.climate_state["event_ends_at"] = now + timedelta(hours=1)
-                        print(f"[CLIMAT] Activated event {event_key} ({event_info['emoji']}) until {bot.climate_state['event_ends_at']}")
-                        # Annonce dans le salon texte ; une erreur d'envoi ne doit pas arrêter la boucle
-                        types_txt = ", ".join(sorted(t.capitalize() for t in event_info["types"]))
-                        try:
-                            channel = bot.get_channel(TEXT_CHANNEL_ID)
-                            await channel.send(f"{event_info['emoji']} **Événement climatique : {event_key.replace('_', ' ').capitalize()}** pendant 1 h. Pokémon de type : {types_txt}.")
-                        except Exception as e:
-                            print(f"[CLIMAT] Annonce impossible : {e}")
+            # Changement à chaque nouvelle heure entre 6h et 22h (le dernier se lance à 22h)
+            hour_key = now.replace(minute=0, second=0, microsecond=0)
+            if 6 <= hour <= 22 and hour_key != last_change:
+                last_change = hour_key
+                # Pas le même event que l'heure précédente, si possible
+                choices = [k for k in CLIMATIC_EVENTS if k != bot.climate_state.get("active_event")]
+                event_key = random.choice(choices)
+                event_info = CLIMATIC_EVENTS[event_key]
+                bot.climate_state["active_event"] = event_key
+                bot.climate_state["event_ends_at"] = now + timedelta(hours=1)
+                print(f"[CLIMAT] Activated event {event_key} ({event_info['emoji']}) until {bot.climate_state['event_ends_at']}")
+                # Annonce dans le salon texte ; une erreur d'envoi ne doit pas arrêter la boucle
+                types_txt = ", ".join(sorted(t.capitalize() for t in event_info["types"]))
+                try:
+                    channel = bot.get_channel(TEXT_CHANNEL_ID)
+                    await channel.send(f"{event_info['emoji']} **Événement climatique : {event_key.replace('_', ' ').capitalize()}** pendant 1 h. Pokémon de type : {types_txt}.")
+                except Exception as e:
+                    print(f"[CLIMAT] Annonce impossible : {e}")
 
             # If there is an active event, and it expired, clear it
             if bot.climate_state.get("active_event") and bot.climate_state.get("event_ends_at"):
