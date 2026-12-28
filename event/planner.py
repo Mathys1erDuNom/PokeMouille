@@ -1,11 +1,11 @@
 import asyncio
 import random
 import re
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 
 import pytz
 
-from BDD.event_status_db import is_event_active, set_event_active
+from BDD.event_status_db import is_event_active, set_event_active, load_planner_state, save_planner_state
 from event.event_climatique import _climate_loop
 from event.event_rocket import open_rocket_event, rocket_cooldown_remaining
 from event.forme_regionale import activate_forme_regionale, deactivate_forme_regionale
@@ -19,13 +19,47 @@ TICK_SECONDS = 30
 START_WITH_EVENT = False       # False : aucun event au démarrage, premier tirage dans 14 jours
 WEEKLY_POOL = ["climat", "raid", "rocket", "forme_regionale"]
 
-# État en mémoire : volontairement perdu au redémarrage (le tirage ne survit pas).
-# Rocket, lui, est stocké en base (event_status) pour garder son cooldown de 2 mois.
+# État en mémoire, copie de la table planner_state : rechargé au démarrage, sauvegardé à chaque changement.
 state = {"started": False, "next_draw": None, "current": None, "ends_at": None, "raid_day": None, "draws": 0, "forced": None}
 
 
 def _now():
     return datetime.now(TIMEZONE)
+
+
+def _save():
+    save_planner_state({
+        "next_draw": state["next_draw"].isoformat() if state["next_draw"] else None,
+        "current": state["current"],
+        "ends_at": state["ends_at"].isoformat() if state["ends_at"] else None,
+        "raid_day": state["raid_day"].isoformat() if state["raid_day"] else None,
+        "draws": state["draws"],
+        "forced": state["forced"],
+    })
+
+
+def _load():
+    saved = load_planner_state()
+    if not saved:
+        return
+    state.update(
+        next_draw=datetime.fromisoformat(saved["next_draw"]) if saved["next_draw"] else None,
+        current=saved["current"],
+        ends_at=datetime.fromisoformat(saved["ends_at"]) if saved["ends_at"] else None,
+        raid_day=date.fromisoformat(saved["raid_day"]) if saved["raid_day"] else None,
+        draws=saved["draws"],
+        forced=saved["forced"],
+    )
+
+
+def _restore_effects(bot):
+    """Relance au démarrage ce que la semaine en cours active en mémoire (climat, formes régionales)."""
+    if not state["current"] or not state["ends_at"] or state["ends_at"] <= _now():
+        return  # rien en cours, ou semaine finie pendant l'arrêt : la boucle la termine
+    if state["current"] == "climat":
+        _start_climate(bot)
+    elif state["current"] == "forme_regionale":
+        activate_forme_regionale(bot)
 
 
 def _climate_running(bot):
@@ -57,6 +91,7 @@ def _end_current(bot):
         deactivate_forme_regionale(bot)
     state["current"] = None
     state["ends_at"] = None
+    _save()
     return name
 
 
@@ -85,6 +120,7 @@ async def _draw(bot, channel):
     elif choice == "rocket":
         # Rocket : fenêtre de 1 mois gérée par open_rocket_event (annonce comprise)
         await open_rocket_event(channel)
+    _save()
 
 
 async def planner_loop(bot, channel_id):
@@ -94,13 +130,17 @@ async def planner_loop(bot, channel_id):
     state["started"] = True
 
     await bot.wait_until_ready()
+    _load()
+    _restore_effects(bot)
     channel = bot.get_channel(channel_id)
     if channel is None:
         print(f"[PLANNER] Salon introuvable (id={channel_id}), planning désactivé.")
         return
 
-    # Premier tirage : immédiat si START_WITH_EVENT, sinon après un cycle complet
-    state["next_draw"] = _now() if START_WITH_EVENT else _now() + CYCLE
+    # Premier tirage : immédiat si START_WITH_EVENT, sinon après un cycle complet (garder celui de la base)
+    if state["next_draw"] is None:
+        state["next_draw"] = _now() if START_WITH_EVENT else _now() + CYCLE
+    _save()
 
     while not bot.is_closed():
         now = _now()
@@ -120,6 +160,7 @@ async def planner_loop(bot, channel_id):
         # Raid à 20h, uniquement pendant la semaine raid (un seul par jour)
         if state["current"] == "raid" and now.hour == RAID_HOUR and state["raid_day"] != now.date():
             state["raid_day"] = now.date()
+            _save()
             asyncio.ensure_future(bot.run_raid())
 
         await asyncio.sleep(TICK_SECONDS)
@@ -155,6 +196,7 @@ def setup_planner(bot):
             return
         state["forced"] = nom
         state["next_draw"] = when
+        _save()
         await ctx.send(f"✅ Prochain event : **{nom}**, tirage prévu le {when.strftime('%d/%m à %H:%M')}.")
 
     @bot.command(name="finevent")

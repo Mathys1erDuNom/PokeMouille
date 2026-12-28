@@ -58,7 +58,7 @@ def filter_pools_by_types(pokemon_pool: List[dict], shiny_pool: List[dict], allo
         return list(pokemon_pool), list(shiny_pool)
 
     filtered = [p for p in pokemon_pool if _pokemon_has_type(p, allowed_types)]
-    filtered_shiny = [p for p in shiny_pool if _pokemon_has_type(p, allowed_types) or p.get("name", "").endswith("_shiny")]
+    filtered_shiny = [p for p in shiny_pool if _pokemon_has_type(p, allowed_types)]
     return filtered, filtered_shiny
 
 

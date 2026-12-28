@@ -1078,8 +1078,7 @@ async def spawn(ctx, *args):
             channel=ctx.channel,
             force=True,
             author=ctx.author,
-            shiny_rate=DEFAULT_SHINY_RATE,
-            ignore_climate=True
+            shiny_rate=DEFAULT_SHINY_RATE
         )
         return
 
@@ -1117,8 +1116,7 @@ async def spawn(ctx, *args):
         author=ctx.author,
         target_user=target_user,
         pokemon_name=pokemon_name,
-        shiny_rate=shiny_rate,
-        ignore_climate=True
+        shiny_rate=shiny_rate
     )
 
 

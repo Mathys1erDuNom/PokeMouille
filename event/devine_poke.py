@@ -9,6 +9,7 @@ import aiohttp
 import io
 from utils import is_croco
 from event.forme_regionale import pick_forme_regionale_pokemon
+from event.event_climatique import filter_pools_by_types, get_allowed_types_for_current_state
 
 project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 json_dir = os.path.join(project_root, "json")
@@ -115,7 +116,11 @@ def setup_guess_pokemon_command(bot, spawn_pokemon=None, role_id=None, authorize
             await channel.send("Pas assez de Pokémon pour générer un quiz.")
             return
 
-        chosen = pick_forme_regionale_pokemon(bot) or random.choice(all_pokemon)
+        # Respecte le climat : même filtre de types que les spawns (fallback sur tout si vide)
+        pool = all_pokemon
+        if getattr(bot, "climate_enabled", False) and hasattr(bot, "climate_state"):
+            pool = filter_pools_by_types(all_pokemon, [], get_allowed_types_for_current_state(bot))[0] or all_pokemon
+        chosen = pick_forme_regionale_pokemon(bot) or random.choice(pool)
         correct_name = chosen["name"]
         image_url = chosen["image"]
 

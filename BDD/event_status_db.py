@@ -1,5 +1,6 @@
 import os
 import psycopg2
+from psycopg2.extras import Json
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -19,6 +20,13 @@ CREATE TABLE IF NOT EXISTS event_status (
 """)
 cur.execute("ALTER TABLE event_status ADD COLUMN IF NOT EXISTS ends_at TIMESTAMPTZ;")
 cur.execute("ALTER TABLE event_status ADD COLUMN IF NOT EXISTS started_at TIMESTAMPTZ;")
+# État du planner (tirage suivant, semaine en cours...) : une seule ligne, id = 1
+cur.execute("""
+CREATE TABLE IF NOT EXISTS planner_state (
+    id   INT PRIMARY KEY,
+    data JSONB NOT NULL
+);
+""")
 conn.commit()
 
 
@@ -48,5 +56,20 @@ def set_event_active(event_name: str, active: bool, ends_at=None) -> None:
             ends_at = EXCLUDED.ends_at,
             started_at = CASE WHEN EXCLUDED.active THEN now() ELSE event_status.started_at END
     """, (event_name, active, ends_at, active))
+    conn.commit()
+
+
+def load_planner_state():
+    """État du planner sauvegardé (dict), ou None si jamais sauvegardé."""
+    cur.execute("SELECT data FROM planner_state WHERE id = 1")
+    row = cur.fetchone()
+    return row[0] if row else None
+
+
+def save_planner_state(data: dict) -> None:
+    cur.execute("""
+        INSERT INTO planner_state (id, data) VALUES (1, %s)
+        ON CONFLICT (id) DO UPDATE SET data = EXCLUDED.data
+    """, (Json(data),))
     conn.commit()
 
