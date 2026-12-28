@@ -5,6 +5,8 @@ import pytz
 import unicodedata
 from typing import Iterable, List, Tuple, Optional
 
+from utils import TEXT_CHANNEL_ID
+
 # Module to manage day/night and short climatic events that filter
 # the Pokémon pools. Attach state to the `bot` instance via
 # setup_event_climatique(bot, base_pools=(full_pokemon_data, full_pokemon_shiny_data)).
@@ -96,6 +98,13 @@ async def _climate_loop(bot, timezone: pytz.timezone, event_chance_per_2h: float
                         bot.climate_state["active_event"] = event_key
                         bot.climate_state["event_ends_at"] = now + timedelta(hours=2)
                         print(f"[CLIMAT] Activated event {event_key} ({event_info['emoji']}) until {bot.climate_state['event_ends_at']}")
+                        # Annonce dans le salon texte ; une erreur d'envoi ne doit pas arrêter la boucle
+                        types_txt = ", ".join(sorted(t.capitalize() for t in event_info["types"]))
+                        try:
+                            channel = bot.get_channel(TEXT_CHANNEL_ID)
+                            await channel.send(f"{event_info['emoji']} **Événement climatique : {event_key.replace('_', ' ').capitalize()}** pendant 2 h. Pokémon de type : {types_txt}.")
+                        except Exception as e:
+                            print(f"[CLIMAT] Annonce impossible : {e}")
 
             # If there is an active event, and it expired, clear it
             if bot.climate_state.get("active_event") and bot.climate_state.get("event_ends_at"):
