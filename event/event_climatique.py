@@ -87,9 +87,9 @@ async def _climate_loop(bot, timezone: pytz.timezone):
                 "event_ends_at": existing.get("event_ends_at"),
             }
 
-            # Changement à chaque nouvelle heure entre 6h et 22h (le dernier se lance à 22h)
+            # Changement à chaque nouvelle heure entre 10h et 22h (le dernier se lance à 22h)
             hour_key = now.replace(minute=0, second=0, microsecond=0)
-            if 6 <= hour <= 22 and hour_key != last_change:
+            if 10 <= hour <= 22 and hour_key != last_change:
                 last_change = hour_key
                 if random.random() < CHANCE_EVENT:
                     # Pas le même event que l'heure précédente, si possible
